@@ -1,0 +1,508 @@
+{
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "networkx": "3.7",
+    "numpy": "2.4.6",
+    "seaborn": "0.13.2"
+  },
+  "S_exposure": "S",
+  "S_protection": 0.5,
+  "prior_windows": {
+    "B1": "W",
+    "B2": "E",
+    "B3": "S",
+    "L": "NS",
+    "D": "W",
+    "K": "WE"
+  },
+  "rain_cut": 1.5,
+  "glazed": true,
+  "exchange": 0,
+  "reference_hops": 2,
+  "windows": {
+    "B1": "W",
+    "B2": "E",
+    "B3": "S",
+    "L": "NS",
+    "D": "WE",
+    "K": "W"
+  },
+  "profiles": {
+    "H1": {
+      "N": -1,
+      "E": 0,
+      "S": 0,
+      "W": 1
+    },
+    "H2": {
+      "N": 1,
+      "E": -1,
+      "S": 0,
+      "W": 0
+    },
+    "H3": {
+      "N": 0,
+      "E": 1,
+      "S": -1,
+      "W": 0
+    },
+    "H4": {
+      "N": 0,
+      "E": 0,
+      "S": 1,
+      "W": -1
+    },
+    "H5": {
+      "N": 0,
+      "E": 0,
+      "S": 0,
+      "W": 0
+    },
+    "H6": {
+      "N": 1,
+      "E": 1,
+      "S": 1,
+      "W": 1
+    }
+  },
+  "cases": {
+    "Normal": {},
+    "Heat": {
+      "heat": true
+    },
+    "Outage": {
+      "power": false
+    },
+    "Water T1": {
+      "failed": [
+        "T1"
+      ]
+    },
+    "Rain": {
+      "rain": true
+    },
+    "Hot outage": {
+      "heat": true,
+      "power": false
+    },
+    "Wet outage": {
+      "rain": true,
+      "power": false
+    },
+    "Hot wet outage": {
+      "heat": true,
+      "rain": true,
+      "power": false
+    }
+  },
+  "sensitivity": {
+    "H1": {
+      "profile": "H1"
+    },
+    "H2": {
+      "profile": "H2"
+    },
+    "H3": {
+      "profile": "H3"
+    },
+    "H4": {
+      "profile": "H4"
+    },
+    "H5": {
+      "profile": "H5"
+    },
+    "H6": {
+      "profile": "H6"
+    },
+    "no benefit": {
+      "benefit": false
+    },
+    "adjacent": {
+      "adjacent": true
+    },
+    "private doors shut": {
+      "private": true
+    },
+    "strict sanitation": {
+      "strict": true
+    },
+    "D1 study": {
+      "study_min": 1
+    },
+    "D2 cook": {
+      "cook_min": 2
+    },
+    "earlier severe": {
+      "limits": [
+        0.5,
+        1.25
+      ],
+      "lam": 0.5
+    },
+    "later severe": {
+      "limits": [
+        0.5,
+        1.75
+      ],
+      "lam": 0.5
+    },
+    "mid threshold": {
+      "lam": 0.5
+    },
+    "hops 0": {
+      "hops": 0
+    },
+    "hops 1": {
+      "hops": 1
+    },
+    "hops 2": {
+      "hops": 2
+    },
+    "hops 10": {
+      "hops": 10
+    },
+    "rain none shelter 0": {
+      "rain": true,
+      "protect": [],
+      "protection": 0
+    },
+    "rain none shelter 0.5": {
+      "rain": true,
+      "protect": [],
+      "protection": 0.5
+    },
+    "rain none shelter 1": {
+      "rain": true,
+      "protect": [],
+      "protection": 1
+    },
+    "rain first shelter 0": {
+      "rain": true,
+      "protect": [
+        [
+          "B1",
+          0
+        ],
+        [
+          "B2",
+          0
+        ],
+        [
+          "B3",
+          0
+        ],
+        [
+          "L",
+          0
+        ]
+      ],
+      "protection": 0
+    },
+    "rain first shelter 0.5": {
+      "rain": true,
+      "protect": [
+        [
+          "B1",
+          0
+        ],
+        [
+          "B2",
+          0
+        ],
+        [
+          "B3",
+          0
+        ],
+        [
+          "L",
+          0
+        ]
+      ],
+      "protection": 0.5
+    },
+    "rain first shelter 1": {
+      "rain": true,
+      "protect": [
+        [
+          "B1",
+          0
+        ],
+        [
+          "B2",
+          0
+        ],
+        [
+          "B3",
+          0
+        ],
+        [
+          "L",
+          0
+        ]
+      ],
+      "protection": 1
+    },
+    "rain last shelter 0": {
+      "rain": true,
+      "protect": [
+        [
+          "L",
+          1
+        ],
+        [
+          "D",
+          0
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "K",
+          0
+        ]
+      ],
+      "protection": 0
+    },
+    "rain last shelter 0.5": {
+      "rain": true,
+      "protect": [
+        [
+          "L",
+          1
+        ],
+        [
+          "D",
+          0
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "K",
+          0
+        ]
+      ],
+      "protection": 0.5
+    },
+    "rain last shelter 1": {
+      "rain": true,
+      "protect": [
+        [
+          "L",
+          1
+        ],
+        [
+          "D",
+          0
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "K",
+          0
+        ]
+      ],
+      "protection": 1
+    },
+    "rain all shelter 0": {
+      "rain": true,
+      "protect": [
+        [
+          "B1",
+          0
+        ],
+        [
+          "B2",
+          0
+        ],
+        [
+          "B3",
+          0
+        ],
+        [
+          "L",
+          0
+        ],
+        [
+          "L",
+          1
+        ],
+        [
+          "D",
+          0
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "K",
+          0
+        ]
+      ],
+      "protection": 0
+    },
+    "rain all shelter 0.5": {
+      "rain": true,
+      "protect": [
+        [
+          "B1",
+          0
+        ],
+        [
+          "B2",
+          0
+        ],
+        [
+          "B3",
+          0
+        ],
+        [
+          "L",
+          0
+        ],
+        [
+          "L",
+          1
+        ],
+        [
+          "D",
+          0
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "K",
+          0
+        ]
+      ],
+      "protection": 0.5
+    },
+    "rain all shelter 1": {
+      "rain": true,
+      "protect": [
+        [
+          "B1",
+          0
+        ],
+        [
+          "B2",
+          0
+        ],
+        [
+          "B3",
+          0
+        ],
+        [
+          "L",
+          0
+        ],
+        [
+          "L",
+          1
+        ],
+        [
+          "D",
+          0
+        ],
+        [
+          "D",
+          1
+        ],
+        [
+          "K",
+          0
+        ]
+      ],
+      "protection": 1
+    },
+    "opaque S door": {
+      "glazed": false
+    },
+    "strict rain closure": {
+      "rain": true,
+      "rain_cut": 1
+    },
+    "close in rain, protected B3": {
+      "rain": true,
+      "rain_cut": 1,
+      "protect": [
+        [
+          "B3",
+          0
+        ]
+      ]
+    }
+  },
+  "demand": {
+    "Sleep": 6,
+    "Toilet": 6,
+    "Bathe": 6,
+    "Cook": 1,
+    "Study": 1,
+    "Visit": 4
+  },
+  "capacity": {
+    "Sleep": {
+      "B": 3,
+      "T": 0,
+      "L": 3,
+      "D": 2,
+      "K": 0,
+      "C": 0,
+      "S": 0
+    },
+    "Toilet": {
+      "B": 0,
+      "T": 1,
+      "L": 0,
+      "D": 0,
+      "K": 0,
+      "C": 0,
+      "S": 0
+    },
+    "Bathe": {
+      "B": 0,
+      "T": 1,
+      "L": 0,
+      "D": 0,
+      "K": 0,
+      "C": 0,
+      "S": 0
+    },
+    "Cook": {
+      "B": 0,
+      "T": 0,
+      "L": 0,
+      "D": 0,
+      "K": 1,
+      "C": 0,
+      "S": 0
+    },
+    "Study": {
+      "B": 1,
+      "T": 0,
+      "L": 1,
+      "D": 1,
+      "K": 0,
+      "C": 0,
+      "S": 1
+    },
+    "Visit": {
+      "B": 0,
+      "T": 0,
+      "L": 4,
+      "D": 4,
+      "K": 0,
+      "C": 0,
+      "S": 2
+    }
+  }
+}

@@ -1,0 +1,9 @@
+layout,hops,B1_state,activity,served,retention,relocated,crossings,crowding,route_conflicts,discomfort,open_private,night_access,witness,vectors
+C-CCC-C-C-L,0,2,Sleep,6,100.0,2,4,0,0,4,0,True,"B1>L,B1>L",1
+C-CCC-C-C-L,1,2,Sleep,6,100.0,2,4,0,0,4,0,True,"B1>L,B1>L",1
+C-CCC-C-C-L,2,1,Sleep,6,100.0,0,0,0,0,2,3,True,stay,1
+C-CCC-C-C-L,3,1,Sleep,6,100.0,0,0,0,0,2,3,True,stay,1
+C-LCC-C-C-L,0,2,Sleep,6,100.0,2,2,0,0,4,0,True,"B1>L,B1>L",1
+C-LCC-C-C-L,1,2,Sleep,6,100.0,2,2,0,0,4,0,True,"B1>L,B1>L",1
+C-LCC-C-C-L,2,2,Sleep,6,100.0,2,2,0,0,0,2,True,"B1>L,B1>L",1
+C-LCC-C-C-L,3,1,Sleep,6,100.0,0,0,0,0,2,3,True,stay,1

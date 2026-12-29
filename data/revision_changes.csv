@@ -1,0 +1,25 @@
+scenario,sleep,moved,crossings,compromised,cook,study,study_moved,study_locations,joint,S_stress,host_stress,S_paths,comparison
+Heat,0,0,0,0,96,0,0,0,0,0,8,0,J10 to windows_only
+Hot outage,0,192,192,192,96,0,0,864,0,0,56,0,J10 to windows_only
+Hot wet outage,0,0,0,0,0,0,0,0,0,0,0,0,J10 to windows_only
+Normal,0,0,0,0,0,0,0,0,0,0,0,0,J10 to windows_only
+Outage,0,0,0,0,0,0,0,864,0,0,0,0,J10 to windows_only
+Rain,0,0,0,0,0,0,0,0,0,0,0,0,J10 to windows_only
+Water T1,0,0,0,0,0,0,0,0,0,0,0,0,J10 to windows_only
+Wet outage,0,0,0,0,0,0,0,864,0,0,0,0,J10 to windows_only
+Heat,0,0,0,0,0,0,0,0,0,0,18,864,windows_only to J11
+Hot outage,0,24,24,32,0,0,144,432,0,0,50,864,windows_only to J11
+Hot wet outage,0,0,0,0,0,0,0,864,864,864,0,0,windows_only to J11
+Normal,0,0,0,0,0,0,0,0,0,0,0,0,windows_only to J11
+Outage,0,0,0,0,0,0,144,432,0,0,0,0,windows_only to J11
+Rain,0,0,0,0,0,0,0,864,0,864,0,0,windows_only to J11
+Water T1,0,0,0,0,0,0,0,0,0,0,0,0,windows_only to J11
+Wet outage,0,0,0,0,0,0,144,864,0,864,0,0,windows_only to J11
+Heat,0,0,0,0,96,0,0,0,0,0,18,864,J10 to J11
+Hot outage,0,184,184,192,96,0,144,864,0,0,66,864,J10 to J11
+Hot wet outage,0,0,0,0,0,0,0,864,864,864,0,0,J10 to J11
+Normal,0,0,0,0,0,0,0,0,0,0,0,0,J10 to J11
+Outage,0,0,0,0,0,0,144,864,0,0,0,0,J10 to J11
+Rain,0,0,0,0,0,0,0,864,0,864,0,0,J10 to J11
+Water T1,0,0,0,0,0,0,0,0,0,0,0,0,J10 to J11
+Wet outage,0,0,0,0,0,0,144,864,0,864,0,0,J10 to J11

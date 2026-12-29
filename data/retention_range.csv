@@ -1,0 +1,49 @@
+scenario,activity,min,max,nunique
+Normal,Sleep,100.0,100.0,1
+Normal,Toilet,100.0,100.0,1
+Normal,Bathe,100.0,100.0,1
+Normal,Cook,100.0,100.0,1
+Normal,Study,100.0,100.0,1
+Normal,Visit,100.0,100.0,1
+Heat,Sleep,100.0,100.0,1
+Heat,Toilet,100.0,100.0,1
+Heat,Bathe,100.0,100.0,1
+Heat,Cook,0.0,100.0,2
+Heat,Study,100.0,100.0,1
+Heat,Visit,100.0,100.0,1
+Outage,Sleep,100.0,100.0,1
+Outage,Toilet,100.0,100.0,1
+Outage,Bathe,100.0,100.0,1
+Outage,Cook,100.0,100.0,1
+Outage,Study,100.0,100.0,1
+Outage,Visit,100.0,100.0,1
+Water T1,Sleep,100.0,100.0,1
+Water T1,Toilet,100.0,100.0,1
+Water T1,Bathe,100.0,100.0,1
+Water T1,Cook,100.0,100.0,1
+Water T1,Study,100.0,100.0,1
+Water T1,Visit,100.0,100.0,1
+Rain,Sleep,100.0,100.0,1
+Rain,Toilet,100.0,100.0,1
+Rain,Bathe,100.0,100.0,1
+Rain,Cook,100.0,100.0,1
+Rain,Study,100.0,100.0,1
+Rain,Visit,100.0,100.0,1
+Hot outage,Sleep,100.0,100.0,1
+Hot outage,Toilet,100.0,100.0,1
+Hot outage,Bathe,100.0,100.0,1
+Hot outage,Cook,0.0,100.0,2
+Hot outage,Study,100.0,100.0,1
+Hot outage,Visit,100.0,100.0,1
+Wet outage,Sleep,100.0,100.0,1
+Wet outage,Toilet,100.0,100.0,1
+Wet outage,Bathe,100.0,100.0,1
+Wet outage,Cook,100.0,100.0,1
+Wet outage,Study,100.0,100.0,1
+Wet outage,Visit,100.0,100.0,1
+Hot wet outage,Sleep,100.0,100.0,1
+Hot wet outage,Toilet,100.0,100.0,1
+Hot wet outage,Bathe,100.0,100.0,1
+Hot wet outage,Cook,0.0,0.0,1
+Hot wet outage,Study,100.0,100.0,1
+Hot wet outage,Visit,100.0,100.0,1
