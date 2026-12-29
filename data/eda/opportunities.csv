@@ -1,0 +1,2593 @@
+layout,condition,bedrooms,direct,indirect,B1_path,B1_state
+C-CCC-C-C-B1,Open,3,2,7,True,1
+C-CCC-C-C-B2,Open,3,2,7,True,1
+C-CCC-C-C-B3,Open,3,2,7,True,1
+C-CCC-C-C-C,Open,3,2,7,True,1
+C-CCC-C-C-L,Open,3,2,7,True,1
+C-CCC-C-C-D,Open,3,2,7,True,1
+C-CCC-C-L-B1,Open,3,2,4,True,1
+C-CCC-C-L-B2,Open,3,2,4,True,1
+C-CCC-C-L-B3,Open,3,2,4,True,1
+C-CCC-C-L-C,Open,3,2,4,True,1
+C-CCC-C-L-L,Open,3,2,4,True,1
+C-CCC-C-L-D,Open,3,2,4,True,1
+C-CCC-C-X-B1,Open,3,2,7,True,1
+C-CCC-C-X-B2,Open,3,2,7,True,1
+C-CCC-C-X-B3,Open,3,2,7,True,1
+C-CCC-C-X-C,Open,3,2,8,True,1
+C-CCC-C-X-L,Open,3,2,7,True,1
+C-CCC-C-X-D,Open,3,2,8,True,1
+C-CCC-L-C-B1,Open,3,2,5,True,1
+C-CCC-L-C-B2,Open,3,2,5,True,1
+C-CCC-L-C-B3,Open,3,2,5,True,1
+C-CCC-L-C-C,Open,3,2,5,True,1
+C-CCC-L-C-L,Open,3,2,5,True,1
+C-CCC-L-C-D,Open,3,2,5,True,1
+C-CCC-L-L-B1,Open,3,2,4,True,1
+C-CCC-L-L-B2,Open,3,2,4,True,1
+C-CCC-L-L-B3,Open,3,2,4,True,1
+C-CCC-L-L-C,Open,3,2,4,True,1
+C-CCC-L-L-L,Open,3,2,4,True,1
+C-CCC-L-L-D,Open,3,2,4,True,1
+C-CCC-L-X-B1,Open,3,2,6,True,1
+C-CCC-L-X-B2,Open,3,2,6,True,1
+C-CCC-L-X-B3,Open,3,2,6,True,1
+C-CCC-L-X-C,Open,3,2,7,True,1
+C-CCC-L-X-L,Open,3,2,6,True,1
+C-CCC-L-X-D,Open,3,2,7,True,1
+C-CCC-X-C-B1,Open,3,2,7,True,1
+C-CCC-X-C-B2,Open,3,2,7,True,1
+C-CCC-X-C-B3,Open,3,2,7,True,1
+C-CCC-X-C-C,Open,3,2,8,True,1
+C-CCC-X-C-L,Open,3,2,7,True,1
+C-CCC-X-C-D,Open,3,2,7,True,1
+C-CCC-X-L-B1,Open,3,2,5,True,1
+C-CCC-X-L-B2,Open,3,2,5,True,1
+C-CCC-X-L-B3,Open,3,2,5,True,1
+C-CCC-X-L-C,Open,3,2,6,True,1
+C-CCC-X-L-L,Open,3,2,5,True,1
+C-CCC-X-L-D,Open,3,2,5,True,1
+C-CCC-X-X-B1,Open,3,2,8,True,1
+C-CCC-X-X-B2,Open,3,2,8,True,1
+C-CCC-X-X-B3,Open,3,2,8,True,1
+C-CCC-X-X-C,Open,3,2,10,True,1
+C-CCC-X-X-L,Open,3,2,8,True,1
+C-CCC-X-X-D,Open,3,2,9,True,1
+C-CCL-C-C-B1,Open,3,2,7,True,1
+C-CCL-C-C-B2,Open,3,2,7,True,1
+C-CCL-C-C-B3,Open,3,2,7,True,1
+C-CCL-C-C-C,Open,3,2,7,True,1
+C-CCL-C-C-L,Open,3,2,7,True,1
+C-CCL-C-C-D,Open,3,2,7,True,1
+C-CCL-C-L-B1,Open,3,2,4,True,1
+C-CCL-C-L-B2,Open,3,2,4,True,1
+C-CCL-C-L-B3,Open,3,2,4,True,1
+C-CCL-C-L-C,Open,3,2,4,True,1
+C-CCL-C-L-L,Open,3,2,4,True,1
+C-CCL-C-L-D,Open,3,2,4,True,1
+C-CCL-C-X-B1,Open,3,2,7,True,1
+C-CCL-C-X-B2,Open,3,2,7,True,1
+C-CCL-C-X-B3,Open,3,2,7,True,1
+C-CCL-C-X-C,Open,3,2,8,True,1
+C-CCL-C-X-L,Open,3,2,7,True,1
+C-CCL-C-X-D,Open,3,2,8,True,1
+C-CCL-L-C-B1,Open,3,2,5,True,1
+C-CCL-L-C-B2,Open,3,2,5,True,1
+C-CCL-L-C-B3,Open,3,2,5,True,1
+C-CCL-L-C-C,Open,3,2,5,True,1
+C-CCL-L-C-L,Open,3,2,5,True,1
+C-CCL-L-C-D,Open,3,2,5,True,1
+C-CCL-L-L-B1,Open,3,2,4,True,1
+C-CCL-L-L-B2,Open,3,2,4,True,1
+C-CCL-L-L-B3,Open,3,2,4,True,1
+C-CCL-L-L-C,Open,3,2,4,True,1
+C-CCL-L-L-L,Open,3,2,4,True,1
+C-CCL-L-L-D,Open,3,2,4,True,1
+C-CCL-L-X-B1,Open,3,2,6,True,1
+C-CCL-L-X-B2,Open,3,2,6,True,1
+C-CCL-L-X-B3,Open,3,2,6,True,1
+C-CCL-L-X-C,Open,3,2,7,True,1
+C-CCL-L-X-L,Open,3,2,6,True,1
+C-CCL-L-X-D,Open,3,2,7,True,1
+C-CCL-X-C-B1,Open,3,2,7,True,1
+C-CCL-X-C-B2,Open,3,2,7,True,1
+C-CCL-X-C-B3,Open,3,2,7,True,1
+C-CCL-X-C-C,Open,3,2,8,True,1
+C-CCL-X-C-L,Open,3,2,7,True,1
+C-CCL-X-C-D,Open,3,2,7,True,1
+C-CCL-X-L-B1,Open,3,2,5,True,1
+C-CCL-X-L-B2,Open,3,2,5,True,1
+C-CCL-X-L-B3,Open,3,2,5,True,1
+C-CCL-X-L-C,Open,3,2,6,True,1
+C-CCL-X-L-L,Open,3,2,5,True,1
+C-CCL-X-L-D,Open,3,2,5,True,1
+C-CCL-X-X-B1,Open,3,2,8,True,1
+C-CCL-X-X-B2,Open,3,2,8,True,1
+C-CCL-X-X-B3,Open,3,2,8,True,1
+C-CCL-X-X-C,Open,3,2,10,True,1
+C-CCL-X-X-L,Open,3,2,8,True,1
+C-CCL-X-X-D,Open,3,2,9,True,1
+C-CLC-C-C-B1,Open,2,2,4,True,1
+C-CLC-C-C-B2,Open,3,2,4,True,1
+C-CLC-C-C-B3,Open,2,2,4,True,1
+C-CLC-C-C-C,Open,2,2,4,True,1
+C-CLC-C-C-L,Open,2,2,4,True,1
+C-CLC-C-C-D,Open,2,2,4,True,1
+C-CLC-C-L-B1,Open,3,2,3,True,1
+C-CLC-C-L-B2,Open,2,2,3,False,2
+C-CLC-C-L-B3,Open,2,2,3,False,2
+C-CLC-C-L-C,Open,2,2,3,False,2
+C-CLC-C-L-L,Open,2,2,3,False,2
+C-CLC-C-L-D,Open,2,2,3,False,2
+C-CLC-C-X-B1,Open,3,2,5,True,1
+C-CLC-C-X-B2,Open,3,2,5,True,1
+C-CLC-C-X-B3,Open,3,2,5,True,1
+C-CLC-C-X-C,Open,3,2,6,True,1
+C-CLC-C-X-L,Open,3,2,5,True,1
+C-CLC-C-X-D,Open,3,2,6,True,1
+C-CLC-L-C-B1,Open,3,2,4,True,1
+C-CLC-L-C-B2,Open,3,2,4,True,1
+C-CLC-L-C-B3,Open,3,2,4,True,1
+C-CLC-L-C-C,Open,3,2,4,True,1
+C-CLC-L-C-L,Open,3,2,4,True,1
+C-CLC-L-C-D,Open,3,2,4,True,1
+C-CLC-L-L-B1,Open,3,2,5,True,1
+C-CLC-L-L-B2,Open,2,2,5,False,2
+C-CLC-L-L-B3,Open,2,2,5,False,2
+C-CLC-L-L-C,Open,2,2,5,False,2
+C-CLC-L-L-L,Open,2,2,5,False,2
+C-CLC-L-L-D,Open,2,2,5,False,2
+C-CLC-L-X-B1,Open,3,2,6,True,1
+C-CLC-L-X-B2,Open,3,2,6,True,1
+C-CLC-L-X-B3,Open,3,2,6,True,1
+C-CLC-L-X-C,Open,3,2,7,True,1
+C-CLC-L-X-L,Open,3,2,6,True,1
+C-CLC-L-X-D,Open,3,2,7,True,1
+C-CLC-X-C-B1,Open,3,2,5,True,1
+C-CLC-X-C-B2,Open,3,2,5,True,1
+C-CLC-X-C-B3,Open,3,2,5,True,1
+C-CLC-X-C-C,Open,3,2,6,True,1
+C-CLC-X-C-L,Open,3,2,5,True,1
+C-CLC-X-C-D,Open,3,2,5,True,1
+C-CLC-X-L-B1,Open,3,2,5,True,1
+C-CLC-X-L-B2,Open,2,2,5,False,2
+C-CLC-X-L-B3,Open,2,2,5,False,2
+C-CLC-X-L-C,Open,2,2,6,False,2
+C-CLC-X-L-L,Open,2,2,5,False,2
+C-CLC-X-L-D,Open,2,2,5,False,2
+C-CLC-X-X-B1,Open,3,2,7,True,1
+C-CLC-X-X-B2,Open,3,2,7,True,1
+C-CLC-X-X-B3,Open,3,2,7,True,1
+C-CLC-X-X-C,Open,3,2,9,True,1
+C-CLC-X-X-L,Open,3,2,7,True,1
+C-CLC-X-X-D,Open,3,2,8,True,1
+C-CLL-C-C-B1,Open,2,2,4,True,1
+C-CLL-C-C-B2,Open,3,2,4,True,1
+C-CLL-C-C-B3,Open,2,2,4,True,1
+C-CLL-C-C-C,Open,2,2,4,True,1
+C-CLL-C-C-L,Open,2,2,4,True,1
+C-CLL-C-C-D,Open,2,2,4,True,1
+C-CLL-C-L-B1,Open,3,2,3,True,1
+C-CLL-C-L-B2,Open,2,2,3,False,2
+C-CLL-C-L-B3,Open,2,2,3,False,2
+C-CLL-C-L-C,Open,2,2,3,False,2
+C-CLL-C-L-L,Open,2,2,3,False,2
+C-CLL-C-L-D,Open,2,2,3,False,2
+C-CLL-C-X-B1,Open,3,2,5,True,1
+C-CLL-C-X-B2,Open,3,2,5,True,1
+C-CLL-C-X-B3,Open,3,2,5,True,1
+C-CLL-C-X-C,Open,3,2,6,True,1
+C-CLL-C-X-L,Open,3,2,5,True,1
+C-CLL-C-X-D,Open,3,2,6,True,1
+C-CLL-L-C-B1,Open,3,2,4,True,1
+C-CLL-L-C-B2,Open,3,2,4,True,1
+C-CLL-L-C-B3,Open,3,2,4,True,1
+C-CLL-L-C-C,Open,3,2,4,True,1
+C-CLL-L-C-L,Open,3,2,4,True,1
+C-CLL-L-C-D,Open,3,2,4,True,1
+C-CLL-L-L-B1,Open,3,2,5,True,1
+C-CLL-L-L-B2,Open,2,2,5,False,2
+C-CLL-L-L-B3,Open,2,2,5,False,2
+C-CLL-L-L-C,Open,2,2,5,False,2
+C-CLL-L-L-L,Open,2,2,5,False,2
+C-CLL-L-L-D,Open,2,2,5,False,2
+C-CLL-L-X-B1,Open,3,2,6,True,1
+C-CLL-L-X-B2,Open,3,2,6,True,1
+C-CLL-L-X-B3,Open,3,2,6,True,1
+C-CLL-L-X-C,Open,3,2,7,True,1
+C-CLL-L-X-L,Open,3,2,6,True,1
+C-CLL-L-X-D,Open,3,2,7,True,1
+C-CLL-X-C-B1,Open,3,2,5,True,1
+C-CLL-X-C-B2,Open,3,2,5,True,1
+C-CLL-X-C-B3,Open,3,2,5,True,1
+C-CLL-X-C-C,Open,3,2,6,True,1
+C-CLL-X-C-L,Open,3,2,5,True,1
+C-CLL-X-C-D,Open,3,2,5,True,1
+C-CLL-X-L-B1,Open,3,2,5,True,1
+C-CLL-X-L-B2,Open,2,2,5,False,2
+C-CLL-X-L-B3,Open,2,2,5,False,2
+C-CLL-X-L-C,Open,2,2,6,False,2
+C-CLL-X-L-L,Open,2,2,5,False,2
+C-CLL-X-L-D,Open,2,2,5,False,2
+C-CLL-X-X-B1,Open,3,2,7,True,1
+C-CLL-X-X-B2,Open,3,2,7,True,1
+C-CLL-X-X-B3,Open,3,2,7,True,1
+C-CLL-X-X-C,Open,3,2,9,True,1
+C-CLL-X-X-L,Open,3,2,7,True,1
+C-CLL-X-X-D,Open,3,2,8,True,1
+C-LCC-C-C-B1,Open,3,2,5,True,1
+C-LCC-C-C-B2,Open,2,2,5,False,2
+C-LCC-C-C-B3,Open,2,2,5,False,2
+C-LCC-C-C-C,Open,2,2,5,False,2
+C-LCC-C-C-L,Open,2,2,5,False,2
+C-LCC-C-C-D,Open,2,2,5,False,2
+C-LCC-C-L-B1,Open,3,2,4,True,1
+C-LCC-C-L-B2,Open,3,2,4,True,1
+C-LCC-C-L-B3,Open,3,2,4,True,1
+C-LCC-C-L-C,Open,3,2,4,True,1
+C-LCC-C-L-L,Open,3,2,4,True,1
+C-LCC-C-L-D,Open,3,2,4,True,1
+C-LCC-C-X-B1,Open,3,2,6,True,1
+C-LCC-C-X-B2,Open,3,2,6,True,1
+C-LCC-C-X-B3,Open,3,2,6,True,1
+C-LCC-C-X-C,Open,3,2,7,True,1
+C-LCC-C-X-L,Open,3,2,6,True,1
+C-LCC-C-X-D,Open,3,2,7,True,1
+C-LCC-L-C-B1,Open,3,2,3,True,1
+C-LCC-L-C-B2,Open,2,2,3,False,2
+C-LCC-L-C-B3,Open,2,2,3,False,2
+C-LCC-L-C-C,Open,2,2,3,False,2
+C-LCC-L-C-L,Open,2,2,3,False,2
+C-LCC-L-C-D,Open,2,2,3,False,2
+C-LCC-L-L-B1,Open,2,2,4,True,1
+C-LCC-L-L-B2,Open,3,2,4,True,1
+C-LCC-L-L-B3,Open,2,2,4,True,1
+C-LCC-L-L-C,Open,2,2,4,True,1
+C-LCC-L-L-L,Open,2,2,4,True,1
+C-LCC-L-L-D,Open,2,2,4,True,1
+C-LCC-L-X-B1,Open,3,2,5,True,1
+C-LCC-L-X-B2,Open,3,2,5,True,1
+C-LCC-L-X-B3,Open,3,2,5,True,1
+C-LCC-L-X-C,Open,3,2,6,True,1
+C-LCC-L-X-L,Open,3,2,5,True,1
+C-LCC-L-X-D,Open,3,2,6,True,1
+C-LCC-X-C-B1,Open,3,2,5,True,1
+C-LCC-X-C-B2,Open,2,2,5,False,2
+C-LCC-X-C-B3,Open,2,2,5,False,2
+C-LCC-X-C-C,Open,2,2,6,False,2
+C-LCC-X-C-L,Open,2,2,5,False,2
+C-LCC-X-C-D,Open,2,2,5,False,2
+C-LCC-X-L-B1,Open,3,2,5,True,1
+C-LCC-X-L-B2,Open,3,2,5,True,1
+C-LCC-X-L-B3,Open,3,2,5,True,1
+C-LCC-X-L-C,Open,3,2,6,True,1
+C-LCC-X-L-L,Open,3,2,5,True,1
+C-LCC-X-L-D,Open,3,2,5,True,1
+C-LCC-X-X-B1,Open,3,2,7,True,1
+C-LCC-X-X-B2,Open,3,2,7,True,1
+C-LCC-X-X-B3,Open,3,2,7,True,1
+C-LCC-X-X-C,Open,3,2,9,True,1
+C-LCC-X-X-L,Open,3,2,7,True,1
+C-LCC-X-X-D,Open,3,2,8,True,1
+C-LCL-C-C-B1,Open,3,2,5,True,1
+C-LCL-C-C-B2,Open,2,2,5,False,2
+C-LCL-C-C-B3,Open,2,2,5,False,2
+C-LCL-C-C-C,Open,2,2,5,False,2
+C-LCL-C-C-L,Open,2,2,5,False,2
+C-LCL-C-C-D,Open,2,2,5,False,2
+C-LCL-C-L-B1,Open,3,2,4,True,1
+C-LCL-C-L-B2,Open,3,2,4,True,1
+C-LCL-C-L-B3,Open,3,2,4,True,1
+C-LCL-C-L-C,Open,3,2,4,True,1
+C-LCL-C-L-L,Open,3,2,4,True,1
+C-LCL-C-L-D,Open,3,2,4,True,1
+C-LCL-C-X-B1,Open,3,2,6,True,1
+C-LCL-C-X-B2,Open,3,2,6,True,1
+C-LCL-C-X-B3,Open,3,2,6,True,1
+C-LCL-C-X-C,Open,3,2,7,True,1
+C-LCL-C-X-L,Open,3,2,6,True,1
+C-LCL-C-X-D,Open,3,2,7,True,1
+C-LCL-L-C-B1,Open,3,2,3,True,1
+C-LCL-L-C-B2,Open,2,2,3,False,2
+C-LCL-L-C-B3,Open,2,2,3,False,2
+C-LCL-L-C-C,Open,2,2,3,False,2
+C-LCL-L-C-L,Open,2,2,3,False,2
+C-LCL-L-C-D,Open,2,2,3,False,2
+C-LCL-L-L-B1,Open,2,2,4,True,1
+C-LCL-L-L-B2,Open,3,2,4,True,1
+C-LCL-L-L-B3,Open,2,2,4,True,1
+C-LCL-L-L-C,Open,2,2,4,True,1
+C-LCL-L-L-L,Open,2,2,4,True,1
+C-LCL-L-L-D,Open,2,2,4,True,1
+C-LCL-L-X-B1,Open,3,2,5,True,1
+C-LCL-L-X-B2,Open,3,2,5,True,1
+C-LCL-L-X-B3,Open,3,2,5,True,1
+C-LCL-L-X-C,Open,3,2,6,True,1
+C-LCL-L-X-L,Open,3,2,5,True,1
+C-LCL-L-X-D,Open,3,2,6,True,1
+C-LCL-X-C-B1,Open,3,2,5,True,1
+C-LCL-X-C-B2,Open,2,2,5,False,2
+C-LCL-X-C-B3,Open,2,2,5,False,2
+C-LCL-X-C-C,Open,2,2,6,False,2
+C-LCL-X-C-L,Open,2,2,5,False,2
+C-LCL-X-C-D,Open,2,2,5,False,2
+C-LCL-X-L-B1,Open,3,2,5,True,1
+C-LCL-X-L-B2,Open,3,2,5,True,1
+C-LCL-X-L-B3,Open,3,2,5,True,1
+C-LCL-X-L-C,Open,3,2,6,True,1
+C-LCL-X-L-L,Open,3,2,5,True,1
+C-LCL-X-L-D,Open,3,2,5,True,1
+C-LCL-X-X-B1,Open,3,2,7,True,1
+C-LCL-X-X-B2,Open,3,2,7,True,1
+C-LCL-X-X-B3,Open,3,2,7,True,1
+C-LCL-X-X-C,Open,3,2,9,True,1
+C-LCL-X-X-L,Open,3,2,7,True,1
+C-LCL-X-X-D,Open,3,2,8,True,1
+C-LLC-C-C-B1,Open,3,2,4,True,1
+C-LLC-C-C-B2,Open,3,2,4,True,1
+C-LLC-C-C-B3,Open,3,2,4,True,1
+C-LLC-C-C-C,Open,3,2,4,True,1
+C-LLC-C-C-L,Open,3,2,4,True,1
+C-LLC-C-C-D,Open,3,2,4,True,1
+C-LLC-C-L-B1,Open,3,2,5,True,1
+C-LLC-C-L-B2,Open,3,2,5,True,1
+C-LLC-C-L-B3,Open,3,2,5,True,1
+C-LLC-C-L-C,Open,3,2,5,True,1
+C-LLC-C-L-L,Open,3,2,5,True,1
+C-LLC-C-L-D,Open,3,2,5,True,1
+C-LLC-C-X-B1,Open,3,2,6,True,1
+C-LLC-C-X-B2,Open,3,2,6,True,1
+C-LLC-C-X-B3,Open,3,2,6,True,1
+C-LLC-C-X-C,Open,3,2,7,True,1
+C-LLC-C-X-L,Open,3,2,6,True,1
+C-LLC-C-X-D,Open,3,2,7,True,1
+C-LLC-L-C-B1,Open,3,2,4,True,1
+C-LLC-L-C-B2,Open,3,2,4,True,1
+C-LLC-L-C-B3,Open,3,2,4,True,1
+C-LLC-L-C-C,Open,3,2,4,True,1
+C-LLC-L-C-L,Open,3,2,4,True,1
+C-LLC-L-C-D,Open,3,2,4,True,1
+C-LLC-L-L-B1,Open,3,2,7,True,1
+C-LLC-L-L-B2,Open,3,2,7,True,1
+C-LLC-L-L-B3,Open,3,2,7,True,1
+C-LLC-L-L-C,Open,3,2,7,True,1
+C-LLC-L-L-L,Open,3,2,7,True,1
+C-LLC-L-L-D,Open,3,2,7,True,1
+C-LLC-L-X-B1,Open,3,2,7,True,1
+C-LLC-L-X-B2,Open,3,2,7,True,1
+C-LLC-L-X-B3,Open,3,2,7,True,1
+C-LLC-L-X-C,Open,3,2,8,True,1
+C-LLC-L-X-L,Open,3,2,7,True,1
+C-LLC-L-X-D,Open,3,2,8,True,1
+C-LLC-X-C-B1,Open,3,2,5,True,1
+C-LLC-X-C-B2,Open,3,2,5,True,1
+C-LLC-X-C-B3,Open,3,2,5,True,1
+C-LLC-X-C-C,Open,3,2,6,True,1
+C-LLC-X-C-L,Open,3,2,5,True,1
+C-LLC-X-C-D,Open,3,2,5,True,1
+C-LLC-X-L-B1,Open,3,2,7,True,1
+C-LLC-X-L-B2,Open,3,2,7,True,1
+C-LLC-X-L-B3,Open,3,2,7,True,1
+C-LLC-X-L-C,Open,3,2,8,True,1
+C-LLC-X-L-L,Open,3,2,7,True,1
+C-LLC-X-L-D,Open,3,2,7,True,1
+C-LLC-X-X-B1,Open,3,2,8,True,1
+C-LLC-X-X-B2,Open,3,2,8,True,1
+C-LLC-X-X-B3,Open,3,2,8,True,1
+C-LLC-X-X-C,Open,3,2,10,True,1
+C-LLC-X-X-L,Open,3,2,8,True,1
+C-LLC-X-X-D,Open,3,2,9,True,1
+C-LLL-C-C-B1,Open,3,2,4,True,1
+C-LLL-C-C-B2,Open,3,2,4,True,1
+C-LLL-C-C-B3,Open,3,2,4,True,1
+C-LLL-C-C-C,Open,3,2,4,True,1
+C-LLL-C-C-L,Open,3,2,4,True,1
+C-LLL-C-C-D,Open,3,2,4,True,1
+C-LLL-C-L-B1,Open,3,2,5,True,1
+C-LLL-C-L-B2,Open,3,2,5,True,1
+C-LLL-C-L-B3,Open,3,2,5,True,1
+C-LLL-C-L-C,Open,3,2,5,True,1
+C-LLL-C-L-L,Open,3,2,5,True,1
+C-LLL-C-L-D,Open,3,2,5,True,1
+C-LLL-C-X-B1,Open,3,2,6,True,1
+C-LLL-C-X-B2,Open,3,2,6,True,1
+C-LLL-C-X-B3,Open,3,2,6,True,1
+C-LLL-C-X-C,Open,3,2,7,True,1
+C-LLL-C-X-L,Open,3,2,6,True,1
+C-LLL-C-X-D,Open,3,2,7,True,1
+C-LLL-L-C-B1,Open,3,2,4,True,1
+C-LLL-L-C-B2,Open,3,2,4,True,1
+C-LLL-L-C-B3,Open,3,2,4,True,1
+C-LLL-L-C-C,Open,3,2,4,True,1
+C-LLL-L-C-L,Open,3,2,4,True,1
+C-LLL-L-C-D,Open,3,2,4,True,1
+C-LLL-L-L-B1,Open,3,2,7,True,1
+C-LLL-L-L-B2,Open,3,2,7,True,1
+C-LLL-L-L-B3,Open,3,2,7,True,1
+C-LLL-L-L-C,Open,3,2,7,True,1
+C-LLL-L-L-L,Open,3,2,7,True,1
+C-LLL-L-L-D,Open,3,2,7,True,1
+C-LLL-L-X-B1,Open,3,2,7,True,1
+C-LLL-L-X-B2,Open,3,2,7,True,1
+C-LLL-L-X-B3,Open,3,2,7,True,1
+C-LLL-L-X-C,Open,3,2,8,True,1
+C-LLL-L-X-L,Open,3,2,7,True,1
+C-LLL-L-X-D,Open,3,2,8,True,1
+C-LLL-X-C-B1,Open,3,2,5,True,1
+C-LLL-X-C-B2,Open,3,2,5,True,1
+C-LLL-X-C-B3,Open,3,2,5,True,1
+C-LLL-X-C-C,Open,3,2,6,True,1
+C-LLL-X-C-L,Open,3,2,5,True,1
+C-LLL-X-C-D,Open,3,2,5,True,1
+C-LLL-X-L-B1,Open,3,2,7,True,1
+C-LLL-X-L-B2,Open,3,2,7,True,1
+C-LLL-X-L-B3,Open,3,2,7,True,1
+C-LLL-X-L-C,Open,3,2,8,True,1
+C-LLL-X-L-L,Open,3,2,7,True,1
+C-LLL-X-L-D,Open,3,2,7,True,1
+C-LLL-X-X-B1,Open,3,2,8,True,1
+C-LLL-X-X-B2,Open,3,2,8,True,1
+C-LLL-X-X-B3,Open,3,2,8,True,1
+C-LLL-X-X-C,Open,3,2,10,True,1
+C-LLL-X-X-L,Open,3,2,8,True,1
+C-LLL-X-X-D,Open,3,2,9,True,1
+L-CCC-C-C-B1,Open,3,2,7,True,1
+L-CCC-C-C-B2,Open,3,2,7,True,1
+L-CCC-C-C-B3,Open,3,2,7,True,1
+L-CCC-C-C-C,Open,3,2,7,True,1
+L-CCC-C-C-L,Open,3,2,7,True,1
+L-CCC-C-C-D,Open,3,2,7,True,1
+L-CCC-C-L-B1,Open,3,2,4,True,1
+L-CCC-C-L-B2,Open,3,2,4,True,1
+L-CCC-C-L-B3,Open,3,2,4,True,1
+L-CCC-C-L-C,Open,3,2,4,True,1
+L-CCC-C-L-L,Open,3,2,4,True,1
+L-CCC-C-L-D,Open,3,2,4,True,1
+L-CCC-C-X-B1,Open,3,2,7,True,1
+L-CCC-C-X-B2,Open,3,2,7,True,1
+L-CCC-C-X-B3,Open,3,2,7,True,1
+L-CCC-C-X-C,Open,3,2,8,True,1
+L-CCC-C-X-L,Open,3,2,7,True,1
+L-CCC-C-X-D,Open,3,2,8,True,1
+L-CCC-L-C-B1,Open,3,2,5,True,1
+L-CCC-L-C-B2,Open,3,2,5,True,1
+L-CCC-L-C-B3,Open,3,2,5,True,1
+L-CCC-L-C-C,Open,3,2,5,True,1
+L-CCC-L-C-L,Open,3,2,5,True,1
+L-CCC-L-C-D,Open,3,2,5,True,1
+L-CCC-L-L-B1,Open,3,2,4,True,1
+L-CCC-L-L-B2,Open,3,2,4,True,1
+L-CCC-L-L-B3,Open,3,2,4,True,1
+L-CCC-L-L-C,Open,3,2,4,True,1
+L-CCC-L-L-L,Open,3,2,4,True,1
+L-CCC-L-L-D,Open,3,2,4,True,1
+L-CCC-L-X-B1,Open,3,2,6,True,1
+L-CCC-L-X-B2,Open,3,2,6,True,1
+L-CCC-L-X-B3,Open,3,2,6,True,1
+L-CCC-L-X-C,Open,3,2,7,True,1
+L-CCC-L-X-L,Open,3,2,6,True,1
+L-CCC-L-X-D,Open,3,2,7,True,1
+L-CCC-X-C-B1,Open,3,2,7,True,1
+L-CCC-X-C-B2,Open,3,2,7,True,1
+L-CCC-X-C-B3,Open,3,2,7,True,1
+L-CCC-X-C-C,Open,3,2,8,True,1
+L-CCC-X-C-L,Open,3,2,7,True,1
+L-CCC-X-C-D,Open,3,2,7,True,1
+L-CCC-X-L-B1,Open,3,2,5,True,1
+L-CCC-X-L-B2,Open,3,2,5,True,1
+L-CCC-X-L-B3,Open,3,2,5,True,1
+L-CCC-X-L-C,Open,3,2,6,True,1
+L-CCC-X-L-L,Open,3,2,5,True,1
+L-CCC-X-L-D,Open,3,2,5,True,1
+L-CCC-X-X-B1,Open,3,2,8,True,1
+L-CCC-X-X-B2,Open,3,2,8,True,1
+L-CCC-X-X-B3,Open,3,2,8,True,1
+L-CCC-X-X-C,Open,3,2,10,True,1
+L-CCC-X-X-L,Open,3,2,8,True,1
+L-CCC-X-X-D,Open,3,2,9,True,1
+L-CCL-C-C-B1,Open,3,2,7,True,1
+L-CCL-C-C-B2,Open,3,2,7,True,1
+L-CCL-C-C-B3,Open,3,2,7,True,1
+L-CCL-C-C-C,Open,3,2,7,True,1
+L-CCL-C-C-L,Open,3,2,7,True,1
+L-CCL-C-C-D,Open,3,2,7,True,1
+L-CCL-C-L-B1,Open,3,2,4,True,1
+L-CCL-C-L-B2,Open,3,2,4,True,1
+L-CCL-C-L-B3,Open,3,2,4,True,1
+L-CCL-C-L-C,Open,3,2,4,True,1
+L-CCL-C-L-L,Open,3,2,4,True,1
+L-CCL-C-L-D,Open,3,2,4,True,1
+L-CCL-C-X-B1,Open,3,2,7,True,1
+L-CCL-C-X-B2,Open,3,2,7,True,1
+L-CCL-C-X-B3,Open,3,2,7,True,1
+L-CCL-C-X-C,Open,3,2,8,True,1
+L-CCL-C-X-L,Open,3,2,7,True,1
+L-CCL-C-X-D,Open,3,2,8,True,1
+L-CCL-L-C-B1,Open,3,2,5,True,1
+L-CCL-L-C-B2,Open,3,2,5,True,1
+L-CCL-L-C-B3,Open,3,2,5,True,1
+L-CCL-L-C-C,Open,3,2,5,True,1
+L-CCL-L-C-L,Open,3,2,5,True,1
+L-CCL-L-C-D,Open,3,2,5,True,1
+L-CCL-L-L-B1,Open,3,2,4,True,1
+L-CCL-L-L-B2,Open,3,2,4,True,1
+L-CCL-L-L-B3,Open,3,2,4,True,1
+L-CCL-L-L-C,Open,3,2,4,True,1
+L-CCL-L-L-L,Open,3,2,4,True,1
+L-CCL-L-L-D,Open,3,2,4,True,1
+L-CCL-L-X-B1,Open,3,2,6,True,1
+L-CCL-L-X-B2,Open,3,2,6,True,1
+L-CCL-L-X-B3,Open,3,2,6,True,1
+L-CCL-L-X-C,Open,3,2,7,True,1
+L-CCL-L-X-L,Open,3,2,6,True,1
+L-CCL-L-X-D,Open,3,2,7,True,1
+L-CCL-X-C-B1,Open,3,2,7,True,1
+L-CCL-X-C-B2,Open,3,2,7,True,1
+L-CCL-X-C-B3,Open,3,2,7,True,1
+L-CCL-X-C-C,Open,3,2,8,True,1
+L-CCL-X-C-L,Open,3,2,7,True,1
+L-CCL-X-C-D,Open,3,2,7,True,1
+L-CCL-X-L-B1,Open,3,2,5,True,1
+L-CCL-X-L-B2,Open,3,2,5,True,1
+L-CCL-X-L-B3,Open,3,2,5,True,1
+L-CCL-X-L-C,Open,3,2,6,True,1
+L-CCL-X-L-L,Open,3,2,5,True,1
+L-CCL-X-L-D,Open,3,2,5,True,1
+L-CCL-X-X-B1,Open,3,2,8,True,1
+L-CCL-X-X-B2,Open,3,2,8,True,1
+L-CCL-X-X-B3,Open,3,2,8,True,1
+L-CCL-X-X-C,Open,3,2,10,True,1
+L-CCL-X-X-L,Open,3,2,8,True,1
+L-CCL-X-X-D,Open,3,2,9,True,1
+L-CLC-C-C-B1,Open,2,2,4,True,1
+L-CLC-C-C-B2,Open,3,2,4,True,1
+L-CLC-C-C-B3,Open,2,2,4,True,1
+L-CLC-C-C-C,Open,2,2,4,True,1
+L-CLC-C-C-L,Open,2,2,4,True,1
+L-CLC-C-C-D,Open,2,2,4,True,1
+L-CLC-C-L-B1,Open,3,2,3,True,1
+L-CLC-C-L-B2,Open,2,2,3,False,2
+L-CLC-C-L-B3,Open,2,2,3,False,2
+L-CLC-C-L-C,Open,2,2,3,False,2
+L-CLC-C-L-L,Open,2,2,3,False,2
+L-CLC-C-L-D,Open,2,2,3,False,2
+L-CLC-C-X-B1,Open,3,2,5,True,1
+L-CLC-C-X-B2,Open,3,2,5,True,1
+L-CLC-C-X-B3,Open,3,2,5,True,1
+L-CLC-C-X-C,Open,3,2,6,True,1
+L-CLC-C-X-L,Open,3,2,5,True,1
+L-CLC-C-X-D,Open,3,2,6,True,1
+L-CLC-L-C-B1,Open,3,2,4,True,1
+L-CLC-L-C-B2,Open,3,2,4,True,1
+L-CLC-L-C-B3,Open,3,2,4,True,1
+L-CLC-L-C-C,Open,3,2,4,True,1
+L-CLC-L-C-L,Open,3,2,4,True,1
+L-CLC-L-C-D,Open,3,2,4,True,1
+L-CLC-L-L-B1,Open,3,2,5,True,1
+L-CLC-L-L-B2,Open,2,2,5,False,2
+L-CLC-L-L-B3,Open,2,2,5,False,2
+L-CLC-L-L-C,Open,2,2,5,False,2
+L-CLC-L-L-L,Open,2,2,5,False,2
+L-CLC-L-L-D,Open,2,2,5,False,2
+L-CLC-L-X-B1,Open,3,2,6,True,1
+L-CLC-L-X-B2,Open,3,2,6,True,1
+L-CLC-L-X-B3,Open,3,2,6,True,1
+L-CLC-L-X-C,Open,3,2,7,True,1
+L-CLC-L-X-L,Open,3,2,6,True,1
+L-CLC-L-X-D,Open,3,2,7,True,1
+L-CLC-X-C-B1,Open,3,2,5,True,1
+L-CLC-X-C-B2,Open,3,2,5,True,1
+L-CLC-X-C-B3,Open,3,2,5,True,1
+L-CLC-X-C-C,Open,3,2,6,True,1
+L-CLC-X-C-L,Open,3,2,5,True,1
+L-CLC-X-C-D,Open,3,2,5,True,1
+L-CLC-X-L-B1,Open,3,2,5,True,1
+L-CLC-X-L-B2,Open,2,2,5,False,2
+L-CLC-X-L-B3,Open,2,2,5,False,2
+L-CLC-X-L-C,Open,2,2,6,False,2
+L-CLC-X-L-L,Open,2,2,5,False,2
+L-CLC-X-L-D,Open,2,2,5,False,2
+L-CLC-X-X-B1,Open,3,2,7,True,1
+L-CLC-X-X-B2,Open,3,2,7,True,1
+L-CLC-X-X-B3,Open,3,2,7,True,1
+L-CLC-X-X-C,Open,3,2,9,True,1
+L-CLC-X-X-L,Open,3,2,7,True,1
+L-CLC-X-X-D,Open,3,2,8,True,1
+L-CLL-C-C-B1,Open,2,2,4,True,1
+L-CLL-C-C-B2,Open,3,2,4,True,1
+L-CLL-C-C-B3,Open,2,2,4,True,1
+L-CLL-C-C-C,Open,2,2,4,True,1
+L-CLL-C-C-L,Open,2,2,4,True,1
+L-CLL-C-C-D,Open,2,2,4,True,1
+L-CLL-C-L-B1,Open,3,2,3,True,1
+L-CLL-C-L-B2,Open,2,2,3,False,2
+L-CLL-C-L-B3,Open,2,2,3,False,2
+L-CLL-C-L-C,Open,2,2,3,False,2
+L-CLL-C-L-L,Open,2,2,3,False,2
+L-CLL-C-L-D,Open,2,2,3,False,2
+L-CLL-C-X-B1,Open,3,2,5,True,1
+L-CLL-C-X-B2,Open,3,2,5,True,1
+L-CLL-C-X-B3,Open,3,2,5,True,1
+L-CLL-C-X-C,Open,3,2,6,True,1
+L-CLL-C-X-L,Open,3,2,5,True,1
+L-CLL-C-X-D,Open,3,2,6,True,1
+L-CLL-L-C-B1,Open,3,2,4,True,1
+L-CLL-L-C-B2,Open,3,2,4,True,1
+L-CLL-L-C-B3,Open,3,2,4,True,1
+L-CLL-L-C-C,Open,3,2,4,True,1
+L-CLL-L-C-L,Open,3,2,4,True,1
+L-CLL-L-C-D,Open,3,2,4,True,1
+L-CLL-L-L-B1,Open,3,2,5,True,1
+L-CLL-L-L-B2,Open,2,2,5,False,2
+L-CLL-L-L-B3,Open,2,2,5,False,2
+L-CLL-L-L-C,Open,2,2,5,False,2
+L-CLL-L-L-L,Open,2,2,5,False,2
+L-CLL-L-L-D,Open,2,2,5,False,2
+L-CLL-L-X-B1,Open,3,2,6,True,1
+L-CLL-L-X-B2,Open,3,2,6,True,1
+L-CLL-L-X-B3,Open,3,2,6,True,1
+L-CLL-L-X-C,Open,3,2,7,True,1
+L-CLL-L-X-L,Open,3,2,6,True,1
+L-CLL-L-X-D,Open,3,2,7,True,1
+L-CLL-X-C-B1,Open,3,2,5,True,1
+L-CLL-X-C-B2,Open,3,2,5,True,1
+L-CLL-X-C-B3,Open,3,2,5,True,1
+L-CLL-X-C-C,Open,3,2,6,True,1
+L-CLL-X-C-L,Open,3,2,5,True,1
+L-CLL-X-C-D,Open,3,2,5,True,1
+L-CLL-X-L-B1,Open,3,2,5,True,1
+L-CLL-X-L-B2,Open,2,2,5,False,2
+L-CLL-X-L-B3,Open,2,2,5,False,2
+L-CLL-X-L-C,Open,2,2,6,False,2
+L-CLL-X-L-L,Open,2,2,5,False,2
+L-CLL-X-L-D,Open,2,2,5,False,2
+L-CLL-X-X-B1,Open,3,2,7,True,1
+L-CLL-X-X-B2,Open,3,2,7,True,1
+L-CLL-X-X-B3,Open,3,2,7,True,1
+L-CLL-X-X-C,Open,3,2,9,True,1
+L-CLL-X-X-L,Open,3,2,7,True,1
+L-CLL-X-X-D,Open,3,2,8,True,1
+L-LCC-C-C-B1,Open,3,2,5,True,1
+L-LCC-C-C-B2,Open,2,2,5,False,2
+L-LCC-C-C-B3,Open,2,2,5,False,2
+L-LCC-C-C-C,Open,2,2,5,False,2
+L-LCC-C-C-L,Open,2,2,5,False,2
+L-LCC-C-C-D,Open,2,2,5,False,2
+L-LCC-C-L-B1,Open,3,2,4,True,1
+L-LCC-C-L-B2,Open,3,2,4,True,1
+L-LCC-C-L-B3,Open,3,2,4,True,1
+L-LCC-C-L-C,Open,3,2,4,True,1
+L-LCC-C-L-L,Open,3,2,4,True,1
+L-LCC-C-L-D,Open,3,2,4,True,1
+L-LCC-C-X-B1,Open,3,2,6,True,1
+L-LCC-C-X-B2,Open,3,2,6,True,1
+L-LCC-C-X-B3,Open,3,2,6,True,1
+L-LCC-C-X-C,Open,3,2,7,True,1
+L-LCC-C-X-L,Open,3,2,6,True,1
+L-LCC-C-X-D,Open,3,2,7,True,1
+L-LCC-L-C-B1,Open,3,2,3,True,1
+L-LCC-L-C-B2,Open,2,2,3,False,2
+L-LCC-L-C-B3,Open,2,2,3,False,2
+L-LCC-L-C-C,Open,2,2,3,False,2
+L-LCC-L-C-L,Open,2,2,3,False,2
+L-LCC-L-C-D,Open,2,2,3,False,2
+L-LCC-L-L-B1,Open,2,2,4,True,1
+L-LCC-L-L-B2,Open,3,2,4,True,1
+L-LCC-L-L-B3,Open,2,2,4,True,1
+L-LCC-L-L-C,Open,2,2,4,True,1
+L-LCC-L-L-L,Open,2,2,4,True,1
+L-LCC-L-L-D,Open,2,2,4,True,1
+L-LCC-L-X-B1,Open,3,2,5,True,1
+L-LCC-L-X-B2,Open,3,2,5,True,1
+L-LCC-L-X-B3,Open,3,2,5,True,1
+L-LCC-L-X-C,Open,3,2,6,True,1
+L-LCC-L-X-L,Open,3,2,5,True,1
+L-LCC-L-X-D,Open,3,2,6,True,1
+L-LCC-X-C-B1,Open,3,2,5,True,1
+L-LCC-X-C-B2,Open,2,2,5,False,2
+L-LCC-X-C-B3,Open,2,2,5,False,2
+L-LCC-X-C-C,Open,2,2,6,False,2
+L-LCC-X-C-L,Open,2,2,5,False,2
+L-LCC-X-C-D,Open,2,2,5,False,2
+L-LCC-X-L-B1,Open,3,2,5,True,1
+L-LCC-X-L-B2,Open,3,2,5,True,1
+L-LCC-X-L-B3,Open,3,2,5,True,1
+L-LCC-X-L-C,Open,3,2,6,True,1
+L-LCC-X-L-L,Open,3,2,5,True,1
+L-LCC-X-L-D,Open,3,2,5,True,1
+L-LCC-X-X-B1,Open,3,2,7,True,1
+L-LCC-X-X-B2,Open,3,2,7,True,1
+L-LCC-X-X-B3,Open,3,2,7,True,1
+L-LCC-X-X-C,Open,3,2,9,True,1
+L-LCC-X-X-L,Open,3,2,7,True,1
+L-LCC-X-X-D,Open,3,2,8,True,1
+L-LCL-C-C-B1,Open,3,2,5,True,1
+L-LCL-C-C-B2,Open,2,2,5,False,2
+L-LCL-C-C-B3,Open,2,2,5,False,2
+L-LCL-C-C-C,Open,2,2,5,False,2
+L-LCL-C-C-L,Open,2,2,5,False,2
+L-LCL-C-C-D,Open,2,2,5,False,2
+L-LCL-C-L-B1,Open,3,2,4,True,1
+L-LCL-C-L-B2,Open,3,2,4,True,1
+L-LCL-C-L-B3,Open,3,2,4,True,1
+L-LCL-C-L-C,Open,3,2,4,True,1
+L-LCL-C-L-L,Open,3,2,4,True,1
+L-LCL-C-L-D,Open,3,2,4,True,1
+L-LCL-C-X-B1,Open,3,2,6,True,1
+L-LCL-C-X-B2,Open,3,2,6,True,1
+L-LCL-C-X-B3,Open,3,2,6,True,1
+L-LCL-C-X-C,Open,3,2,7,True,1
+L-LCL-C-X-L,Open,3,2,6,True,1
+L-LCL-C-X-D,Open,3,2,7,True,1
+L-LCL-L-C-B1,Open,3,2,3,True,1
+L-LCL-L-C-B2,Open,2,2,3,False,2
+L-LCL-L-C-B3,Open,2,2,3,False,2
+L-LCL-L-C-C,Open,2,2,3,False,2
+L-LCL-L-C-L,Open,2,2,3,False,2
+L-LCL-L-C-D,Open,2,2,3,False,2
+L-LCL-L-L-B1,Open,2,2,4,True,1
+L-LCL-L-L-B2,Open,3,2,4,True,1
+L-LCL-L-L-B3,Open,2,2,4,True,1
+L-LCL-L-L-C,Open,2,2,4,True,1
+L-LCL-L-L-L,Open,2,2,4,True,1
+L-LCL-L-L-D,Open,2,2,4,True,1
+L-LCL-L-X-B1,Open,3,2,5,True,1
+L-LCL-L-X-B2,Open,3,2,5,True,1
+L-LCL-L-X-B3,Open,3,2,5,True,1
+L-LCL-L-X-C,Open,3,2,6,True,1
+L-LCL-L-X-L,Open,3,2,5,True,1
+L-LCL-L-X-D,Open,3,2,6,True,1
+L-LCL-X-C-B1,Open,3,2,5,True,1
+L-LCL-X-C-B2,Open,2,2,5,False,2
+L-LCL-X-C-B3,Open,2,2,5,False,2
+L-LCL-X-C-C,Open,2,2,6,False,2
+L-LCL-X-C-L,Open,2,2,5,False,2
+L-LCL-X-C-D,Open,2,2,5,False,2
+L-LCL-X-L-B1,Open,3,2,5,True,1
+L-LCL-X-L-B2,Open,3,2,5,True,1
+L-LCL-X-L-B3,Open,3,2,5,True,1
+L-LCL-X-L-C,Open,3,2,6,True,1
+L-LCL-X-L-L,Open,3,2,5,True,1
+L-LCL-X-L-D,Open,3,2,5,True,1
+L-LCL-X-X-B1,Open,3,2,7,True,1
+L-LCL-X-X-B2,Open,3,2,7,True,1
+L-LCL-X-X-B3,Open,3,2,7,True,1
+L-LCL-X-X-C,Open,3,2,9,True,1
+L-LCL-X-X-L,Open,3,2,7,True,1
+L-LCL-X-X-D,Open,3,2,8,True,1
+L-LLC-C-C-B1,Open,3,2,4,True,1
+L-LLC-C-C-B2,Open,3,2,4,True,1
+L-LLC-C-C-B3,Open,3,2,4,True,1
+L-LLC-C-C-C,Open,3,2,4,True,1
+L-LLC-C-C-L,Open,3,2,4,True,1
+L-LLC-C-C-D,Open,3,2,4,True,1
+L-LLC-C-L-B1,Open,3,2,5,True,1
+L-LLC-C-L-B2,Open,3,2,5,True,1
+L-LLC-C-L-B3,Open,3,2,5,True,1
+L-LLC-C-L-C,Open,3,2,5,True,1
+L-LLC-C-L-L,Open,3,2,5,True,1
+L-LLC-C-L-D,Open,3,2,5,True,1
+L-LLC-C-X-B1,Open,3,2,6,True,1
+L-LLC-C-X-B2,Open,3,2,6,True,1
+L-LLC-C-X-B3,Open,3,2,6,True,1
+L-LLC-C-X-C,Open,3,2,7,True,1
+L-LLC-C-X-L,Open,3,2,6,True,1
+L-LLC-C-X-D,Open,3,2,7,True,1
+L-LLC-L-C-B1,Open,3,2,4,True,1
+L-LLC-L-C-B2,Open,3,2,4,True,1
+L-LLC-L-C-B3,Open,3,2,4,True,1
+L-LLC-L-C-C,Open,3,2,4,True,1
+L-LLC-L-C-L,Open,3,2,4,True,1
+L-LLC-L-C-D,Open,3,2,4,True,1
+L-LLC-L-L-B1,Open,3,2,7,True,1
+L-LLC-L-L-B2,Open,3,2,7,True,1
+L-LLC-L-L-B3,Open,3,2,7,True,1
+L-LLC-L-L-C,Open,3,2,7,True,1
+L-LLC-L-L-L,Open,3,2,7,True,1
+L-LLC-L-L-D,Open,3,2,7,True,1
+L-LLC-L-X-B1,Open,3,2,7,True,1
+L-LLC-L-X-B2,Open,3,2,7,True,1
+L-LLC-L-X-B3,Open,3,2,7,True,1
+L-LLC-L-X-C,Open,3,2,8,True,1
+L-LLC-L-X-L,Open,3,2,7,True,1
+L-LLC-L-X-D,Open,3,2,8,True,1
+L-LLC-X-C-B1,Open,3,2,5,True,1
+L-LLC-X-C-B2,Open,3,2,5,True,1
+L-LLC-X-C-B3,Open,3,2,5,True,1
+L-LLC-X-C-C,Open,3,2,6,True,1
+L-LLC-X-C-L,Open,3,2,5,True,1
+L-LLC-X-C-D,Open,3,2,5,True,1
+L-LLC-X-L-B1,Open,3,2,7,True,1
+L-LLC-X-L-B2,Open,3,2,7,True,1
+L-LLC-X-L-B3,Open,3,2,7,True,1
+L-LLC-X-L-C,Open,3,2,8,True,1
+L-LLC-X-L-L,Open,3,2,7,True,1
+L-LLC-X-L-D,Open,3,2,7,True,1
+L-LLC-X-X-B1,Open,3,2,8,True,1
+L-LLC-X-X-B2,Open,3,2,8,True,1
+L-LLC-X-X-B3,Open,3,2,8,True,1
+L-LLC-X-X-C,Open,3,2,10,True,1
+L-LLC-X-X-L,Open,3,2,8,True,1
+L-LLC-X-X-D,Open,3,2,9,True,1
+L-LLL-C-C-B1,Open,3,2,4,True,1
+L-LLL-C-C-B2,Open,3,2,4,True,1
+L-LLL-C-C-B3,Open,3,2,4,True,1
+L-LLL-C-C-C,Open,3,2,4,True,1
+L-LLL-C-C-L,Open,3,2,4,True,1
+L-LLL-C-C-D,Open,3,2,4,True,1
+L-LLL-C-L-B1,Open,3,2,5,True,1
+L-LLL-C-L-B2,Open,3,2,5,True,1
+L-LLL-C-L-B3,Open,3,2,5,True,1
+L-LLL-C-L-C,Open,3,2,5,True,1
+L-LLL-C-L-L,Open,3,2,5,True,1
+L-LLL-C-L-D,Open,3,2,5,True,1
+L-LLL-C-X-B1,Open,3,2,6,True,1
+L-LLL-C-X-B2,Open,3,2,6,True,1
+L-LLL-C-X-B3,Open,3,2,6,True,1
+L-LLL-C-X-C,Open,3,2,7,True,1
+L-LLL-C-X-L,Open,3,2,6,True,1
+L-LLL-C-X-D,Open,3,2,7,True,1
+L-LLL-L-C-B1,Open,3,2,4,True,1
+L-LLL-L-C-B2,Open,3,2,4,True,1
+L-LLL-L-C-B3,Open,3,2,4,True,1
+L-LLL-L-C-C,Open,3,2,4,True,1
+L-LLL-L-C-L,Open,3,2,4,True,1
+L-LLL-L-C-D,Open,3,2,4,True,1
+L-LLL-L-L-B1,Open,3,2,7,True,1
+L-LLL-L-L-B2,Open,3,2,7,True,1
+L-LLL-L-L-B3,Open,3,2,7,True,1
+L-LLL-L-L-C,Open,3,2,7,True,1
+L-LLL-L-L-L,Open,3,2,7,True,1
+L-LLL-L-L-D,Open,3,2,7,True,1
+L-LLL-L-X-B1,Open,3,2,7,True,1
+L-LLL-L-X-B2,Open,3,2,7,True,1
+L-LLL-L-X-B3,Open,3,2,7,True,1
+L-LLL-L-X-C,Open,3,2,8,True,1
+L-LLL-L-X-L,Open,3,2,7,True,1
+L-LLL-L-X-D,Open,3,2,8,True,1
+L-LLL-X-C-B1,Open,3,2,5,True,1
+L-LLL-X-C-B2,Open,3,2,5,True,1
+L-LLL-X-C-B3,Open,3,2,5,True,1
+L-LLL-X-C-C,Open,3,2,6,True,1
+L-LLL-X-C-L,Open,3,2,5,True,1
+L-LLL-X-C-D,Open,3,2,5,True,1
+L-LLL-X-L-B1,Open,3,2,7,True,1
+L-LLL-X-L-B2,Open,3,2,7,True,1
+L-LLL-X-L-B3,Open,3,2,7,True,1
+L-LLL-X-L-C,Open,3,2,8,True,1
+L-LLL-X-L-L,Open,3,2,7,True,1
+L-LLL-X-L-D,Open,3,2,7,True,1
+L-LLL-X-X-B1,Open,3,2,8,True,1
+L-LLL-X-X-B2,Open,3,2,8,True,1
+L-LLL-X-X-B3,Open,3,2,8,True,1
+L-LLL-X-X-C,Open,3,2,10,True,1
+L-LLL-X-X-L,Open,3,2,8,True,1
+L-LLL-X-X-D,Open,3,2,9,True,1
+C-CCC-C-C-B1,Private doors shut,0,2,1,False,2
+C-CCC-C-C-B2,Private doors shut,0,2,1,False,2
+C-CCC-C-C-B3,Private doors shut,0,2,1,False,2
+C-CCC-C-C-C,Private doors shut,0,2,2,False,2
+C-CCC-C-C-L,Private doors shut,0,2,2,False,2
+C-CCC-C-C-D,Private doors shut,0,2,2,False,2
+C-CCC-C-L-B1,Private doors shut,0,2,0,False,2
+C-CCC-C-L-B2,Private doors shut,0,2,0,False,2
+C-CCC-C-L-B3,Private doors shut,0,2,0,False,2
+C-CCC-C-L-C,Private doors shut,0,2,1,False,2
+C-CCC-C-L-L,Private doors shut,0,2,1,False,2
+C-CCC-C-L-D,Private doors shut,0,2,1,False,2
+C-CCC-C-X-B1,Private doors shut,0,2,1,False,2
+C-CCC-C-X-B2,Private doors shut,0,2,1,False,2
+C-CCC-C-X-B3,Private doors shut,0,2,1,False,2
+C-CCC-C-X-C,Private doors shut,0,2,3,False,2
+C-CCC-C-X-L,Private doors shut,0,2,2,False,2
+C-CCC-C-X-D,Private doors shut,0,2,3,False,2
+C-CCC-L-C-B1,Private doors shut,0,2,0,False,2
+C-CCC-L-C-B2,Private doors shut,0,2,0,False,2
+C-CCC-L-C-B3,Private doors shut,0,2,0,False,2
+C-CCC-L-C-C,Private doors shut,0,2,1,False,2
+C-CCC-L-C-L,Private doors shut,0,2,1,False,2
+C-CCC-L-C-D,Private doors shut,0,2,1,False,2
+C-CCC-L-L-B1,Private doors shut,0,2,1,False,2
+C-CCC-L-L-B2,Private doors shut,0,2,1,False,2
+C-CCC-L-L-B3,Private doors shut,0,2,1,False,2
+C-CCC-L-L-C,Private doors shut,0,2,2,False,2
+C-CCC-L-L-L,Private doors shut,0,2,2,False,2
+C-CCC-L-L-D,Private doors shut,0,2,2,False,2
+C-CCC-L-X-B1,Private doors shut,0,2,1,False,2
+C-CCC-L-X-B2,Private doors shut,0,2,1,False,2
+C-CCC-L-X-B3,Private doors shut,0,2,1,False,2
+C-CCC-L-X-C,Private doors shut,0,2,3,False,2
+C-CCC-L-X-L,Private doors shut,0,2,2,False,2
+C-CCC-L-X-D,Private doors shut,0,2,3,False,2
+C-CCC-X-C-B1,Private doors shut,0,2,1,False,2
+C-CCC-X-C-B2,Private doors shut,0,2,1,False,2
+C-CCC-X-C-B3,Private doors shut,0,2,1,False,2
+C-CCC-X-C-C,Private doors shut,0,2,3,False,2
+C-CCC-X-C-L,Private doors shut,0,2,2,False,2
+C-CCC-X-C-D,Private doors shut,0,2,2,False,2
+C-CCC-X-L-B1,Private doors shut,0,2,1,False,2
+C-CCC-X-L-B2,Private doors shut,0,2,1,False,2
+C-CCC-X-L-B3,Private doors shut,0,2,1,False,2
+C-CCC-X-L-C,Private doors shut,0,2,3,False,2
+C-CCC-X-L-L,Private doors shut,0,2,2,False,2
+C-CCC-X-L-D,Private doors shut,0,2,2,False,2
+C-CCC-X-X-B1,Private doors shut,0,2,2,False,2
+C-CCC-X-X-B2,Private doors shut,0,2,2,False,2
+C-CCC-X-X-B3,Private doors shut,0,2,2,False,2
+C-CCC-X-X-C,Private doors shut,0,2,5,False,2
+C-CCC-X-X-L,Private doors shut,0,2,3,False,2
+C-CCC-X-X-D,Private doors shut,0,2,4,False,2
+C-CCL-C-C-B1,Private doors shut,0,2,1,False,2
+C-CCL-C-C-B2,Private doors shut,0,2,1,False,2
+C-CCL-C-C-B3,Private doors shut,0,2,1,False,2
+C-CCL-C-C-C,Private doors shut,0,2,2,False,2
+C-CCL-C-C-L,Private doors shut,0,2,2,False,2
+C-CCL-C-C-D,Private doors shut,0,2,2,False,2
+C-CCL-C-L-B1,Private doors shut,0,2,0,False,2
+C-CCL-C-L-B2,Private doors shut,0,2,0,False,2
+C-CCL-C-L-B3,Private doors shut,0,2,0,False,2
+C-CCL-C-L-C,Private doors shut,0,2,1,False,2
+C-CCL-C-L-L,Private doors shut,0,2,1,False,2
+C-CCL-C-L-D,Private doors shut,0,2,1,False,2
+C-CCL-C-X-B1,Private doors shut,0,2,1,False,2
+C-CCL-C-X-B2,Private doors shut,0,2,1,False,2
+C-CCL-C-X-B3,Private doors shut,0,2,1,False,2
+C-CCL-C-X-C,Private doors shut,0,2,3,False,2
+C-CCL-C-X-L,Private doors shut,0,2,2,False,2
+C-CCL-C-X-D,Private doors shut,0,2,3,False,2
+C-CCL-L-C-B1,Private doors shut,0,2,0,False,2
+C-CCL-L-C-B2,Private doors shut,0,2,0,False,2
+C-CCL-L-C-B3,Private doors shut,0,2,0,False,2
+C-CCL-L-C-C,Private doors shut,0,2,1,False,2
+C-CCL-L-C-L,Private doors shut,0,2,1,False,2
+C-CCL-L-C-D,Private doors shut,0,2,1,False,2
+C-CCL-L-L-B1,Private doors shut,0,2,1,False,2
+C-CCL-L-L-B2,Private doors shut,0,2,1,False,2
+C-CCL-L-L-B3,Private doors shut,0,2,1,False,2
+C-CCL-L-L-C,Private doors shut,0,2,2,False,2
+C-CCL-L-L-L,Private doors shut,0,2,2,False,2
+C-CCL-L-L-D,Private doors shut,0,2,2,False,2
+C-CCL-L-X-B1,Private doors shut,0,2,1,False,2
+C-CCL-L-X-B2,Private doors shut,0,2,1,False,2
+C-CCL-L-X-B3,Private doors shut,0,2,1,False,2
+C-CCL-L-X-C,Private doors shut,0,2,3,False,2
+C-CCL-L-X-L,Private doors shut,0,2,2,False,2
+C-CCL-L-X-D,Private doors shut,0,2,3,False,2
+C-CCL-X-C-B1,Private doors shut,0,2,1,False,2
+C-CCL-X-C-B2,Private doors shut,0,2,1,False,2
+C-CCL-X-C-B3,Private doors shut,0,2,1,False,2
+C-CCL-X-C-C,Private doors shut,0,2,3,False,2
+C-CCL-X-C-L,Private doors shut,0,2,2,False,2
+C-CCL-X-C-D,Private doors shut,0,2,2,False,2
+C-CCL-X-L-B1,Private doors shut,0,2,1,False,2
+C-CCL-X-L-B2,Private doors shut,0,2,1,False,2
+C-CCL-X-L-B3,Private doors shut,0,2,1,False,2
+C-CCL-X-L-C,Private doors shut,0,2,3,False,2
+C-CCL-X-L-L,Private doors shut,0,2,2,False,2
+C-CCL-X-L-D,Private doors shut,0,2,2,False,2
+C-CCL-X-X-B1,Private doors shut,0,2,2,False,2
+C-CCL-X-X-B2,Private doors shut,0,2,2,False,2
+C-CCL-X-X-B3,Private doors shut,0,2,2,False,2
+C-CCL-X-X-C,Private doors shut,0,2,5,False,2
+C-CCL-X-X-L,Private doors shut,0,2,3,False,2
+C-CCL-X-X-D,Private doors shut,0,2,4,False,2
+C-CLC-C-C-B1,Private doors shut,0,2,1,False,2
+C-CLC-C-C-B2,Private doors shut,0,2,1,False,2
+C-CLC-C-C-B3,Private doors shut,0,2,1,False,2
+C-CLC-C-C-C,Private doors shut,0,2,2,False,2
+C-CLC-C-C-L,Private doors shut,0,2,2,False,2
+C-CLC-C-C-D,Private doors shut,0,2,2,False,2
+C-CLC-C-L-B1,Private doors shut,0,2,0,False,2
+C-CLC-C-L-B2,Private doors shut,0,2,0,False,2
+C-CLC-C-L-B3,Private doors shut,0,2,0,False,2
+C-CLC-C-L-C,Private doors shut,0,2,1,False,2
+C-CLC-C-L-L,Private doors shut,0,2,1,False,2
+C-CLC-C-L-D,Private doors shut,0,2,1,False,2
+C-CLC-C-X-B1,Private doors shut,0,2,1,False,2
+C-CLC-C-X-B2,Private doors shut,0,2,1,False,2
+C-CLC-C-X-B3,Private doors shut,0,2,1,False,2
+C-CLC-C-X-C,Private doors shut,0,2,3,False,2
+C-CLC-C-X-L,Private doors shut,0,2,2,False,2
+C-CLC-C-X-D,Private doors shut,0,2,3,False,2
+C-CLC-L-C-B1,Private doors shut,0,2,0,False,2
+C-CLC-L-C-B2,Private doors shut,0,2,0,False,2
+C-CLC-L-C-B3,Private doors shut,0,2,0,False,2
+C-CLC-L-C-C,Private doors shut,0,2,1,False,2
+C-CLC-L-C-L,Private doors shut,0,2,1,False,2
+C-CLC-L-C-D,Private doors shut,0,2,1,False,2
+C-CLC-L-L-B1,Private doors shut,0,2,1,False,2
+C-CLC-L-L-B2,Private doors shut,0,2,1,False,2
+C-CLC-L-L-B3,Private doors shut,0,2,1,False,2
+C-CLC-L-L-C,Private doors shut,0,2,2,False,2
+C-CLC-L-L-L,Private doors shut,0,2,2,False,2
+C-CLC-L-L-D,Private doors shut,0,2,2,False,2
+C-CLC-L-X-B1,Private doors shut,0,2,1,False,2
+C-CLC-L-X-B2,Private doors shut,0,2,1,False,2
+C-CLC-L-X-B3,Private doors shut,0,2,1,False,2
+C-CLC-L-X-C,Private doors shut,0,2,3,False,2
+C-CLC-L-X-L,Private doors shut,0,2,2,False,2
+C-CLC-L-X-D,Private doors shut,0,2,3,False,2
+C-CLC-X-C-B1,Private doors shut,0,2,1,False,2
+C-CLC-X-C-B2,Private doors shut,0,2,1,False,2
+C-CLC-X-C-B3,Private doors shut,0,2,1,False,2
+C-CLC-X-C-C,Private doors shut,0,2,3,False,2
+C-CLC-X-C-L,Private doors shut,0,2,2,False,2
+C-CLC-X-C-D,Private doors shut,0,2,2,False,2
+C-CLC-X-L-B1,Private doors shut,0,2,1,False,2
+C-CLC-X-L-B2,Private doors shut,0,2,1,False,2
+C-CLC-X-L-B3,Private doors shut,0,2,1,False,2
+C-CLC-X-L-C,Private doors shut,0,2,3,False,2
+C-CLC-X-L-L,Private doors shut,0,2,2,False,2
+C-CLC-X-L-D,Private doors shut,0,2,2,False,2
+C-CLC-X-X-B1,Private doors shut,0,2,2,False,2
+C-CLC-X-X-B2,Private doors shut,0,2,2,False,2
+C-CLC-X-X-B3,Private doors shut,0,2,2,False,2
+C-CLC-X-X-C,Private doors shut,0,2,5,False,2
+C-CLC-X-X-L,Private doors shut,0,2,3,False,2
+C-CLC-X-X-D,Private doors shut,0,2,4,False,2
+C-CLL-C-C-B1,Private doors shut,0,2,1,False,2
+C-CLL-C-C-B2,Private doors shut,0,2,1,False,2
+C-CLL-C-C-B3,Private doors shut,0,2,1,False,2
+C-CLL-C-C-C,Private doors shut,0,2,2,False,2
+C-CLL-C-C-L,Private doors shut,0,2,2,False,2
+C-CLL-C-C-D,Private doors shut,0,2,2,False,2
+C-CLL-C-L-B1,Private doors shut,0,2,0,False,2
+C-CLL-C-L-B2,Private doors shut,0,2,0,False,2
+C-CLL-C-L-B3,Private doors shut,0,2,0,False,2
+C-CLL-C-L-C,Private doors shut,0,2,1,False,2
+C-CLL-C-L-L,Private doors shut,0,2,1,False,2
+C-CLL-C-L-D,Private doors shut,0,2,1,False,2
+C-CLL-C-X-B1,Private doors shut,0,2,1,False,2
+C-CLL-C-X-B2,Private doors shut,0,2,1,False,2
+C-CLL-C-X-B3,Private doors shut,0,2,1,False,2
+C-CLL-C-X-C,Private doors shut,0,2,3,False,2
+C-CLL-C-X-L,Private doors shut,0,2,2,False,2
+C-CLL-C-X-D,Private doors shut,0,2,3,False,2
+C-CLL-L-C-B1,Private doors shut,0,2,0,False,2
+C-CLL-L-C-B2,Private doors shut,0,2,0,False,2
+C-CLL-L-C-B3,Private doors shut,0,2,0,False,2
+C-CLL-L-C-C,Private doors shut,0,2,1,False,2
+C-CLL-L-C-L,Private doors shut,0,2,1,False,2
+C-CLL-L-C-D,Private doors shut,0,2,1,False,2
+C-CLL-L-L-B1,Private doors shut,0,2,1,False,2
+C-CLL-L-L-B2,Private doors shut,0,2,1,False,2
+C-CLL-L-L-B3,Private doors shut,0,2,1,False,2
+C-CLL-L-L-C,Private doors shut,0,2,2,False,2
+C-CLL-L-L-L,Private doors shut,0,2,2,False,2
+C-CLL-L-L-D,Private doors shut,0,2,2,False,2
+C-CLL-L-X-B1,Private doors shut,0,2,1,False,2
+C-CLL-L-X-B2,Private doors shut,0,2,1,False,2
+C-CLL-L-X-B3,Private doors shut,0,2,1,False,2
+C-CLL-L-X-C,Private doors shut,0,2,3,False,2
+C-CLL-L-X-L,Private doors shut,0,2,2,False,2
+C-CLL-L-X-D,Private doors shut,0,2,3,False,2
+C-CLL-X-C-B1,Private doors shut,0,2,1,False,2
+C-CLL-X-C-B2,Private doors shut,0,2,1,False,2
+C-CLL-X-C-B3,Private doors shut,0,2,1,False,2
+C-CLL-X-C-C,Private doors shut,0,2,3,False,2
+C-CLL-X-C-L,Private doors shut,0,2,2,False,2
+C-CLL-X-C-D,Private doors shut,0,2,2,False,2
+C-CLL-X-L-B1,Private doors shut,0,2,1,False,2
+C-CLL-X-L-B2,Private doors shut,0,2,1,False,2
+C-CLL-X-L-B3,Private doors shut,0,2,1,False,2
+C-CLL-X-L-C,Private doors shut,0,2,3,False,2
+C-CLL-X-L-L,Private doors shut,0,2,2,False,2
+C-CLL-X-L-D,Private doors shut,0,2,2,False,2
+C-CLL-X-X-B1,Private doors shut,0,2,2,False,2
+C-CLL-X-X-B2,Private doors shut,0,2,2,False,2
+C-CLL-X-X-B3,Private doors shut,0,2,2,False,2
+C-CLL-X-X-C,Private doors shut,0,2,5,False,2
+C-CLL-X-X-L,Private doors shut,0,2,3,False,2
+C-CLL-X-X-D,Private doors shut,0,2,4,False,2
+C-LCC-C-C-B1,Private doors shut,0,2,1,False,2
+C-LCC-C-C-B2,Private doors shut,0,2,1,False,2
+C-LCC-C-C-B3,Private doors shut,0,2,1,False,2
+C-LCC-C-C-C,Private doors shut,0,2,2,False,2
+C-LCC-C-C-L,Private doors shut,0,2,2,False,2
+C-LCC-C-C-D,Private doors shut,0,2,2,False,2
+C-LCC-C-L-B1,Private doors shut,0,2,0,False,2
+C-LCC-C-L-B2,Private doors shut,0,2,0,False,2
+C-LCC-C-L-B3,Private doors shut,0,2,0,False,2
+C-LCC-C-L-C,Private doors shut,0,2,1,False,2
+C-LCC-C-L-L,Private doors shut,0,2,1,False,2
+C-LCC-C-L-D,Private doors shut,0,2,1,False,2
+C-LCC-C-X-B1,Private doors shut,0,2,1,False,2
+C-LCC-C-X-B2,Private doors shut,0,2,1,False,2
+C-LCC-C-X-B3,Private doors shut,0,2,1,False,2
+C-LCC-C-X-C,Private doors shut,0,2,3,False,2
+C-LCC-C-X-L,Private doors shut,0,2,2,False,2
+C-LCC-C-X-D,Private doors shut,0,2,3,False,2
+C-LCC-L-C-B1,Private doors shut,0,2,0,False,2
+C-LCC-L-C-B2,Private doors shut,0,2,0,False,2
+C-LCC-L-C-B3,Private doors shut,0,2,0,False,2
+C-LCC-L-C-C,Private doors shut,0,2,1,False,2
+C-LCC-L-C-L,Private doors shut,0,2,1,False,2
+C-LCC-L-C-D,Private doors shut,0,2,1,False,2
+C-LCC-L-L-B1,Private doors shut,0,2,1,False,2
+C-LCC-L-L-B2,Private doors shut,0,2,1,False,2
+C-LCC-L-L-B3,Private doors shut,0,2,1,False,2
+C-LCC-L-L-C,Private doors shut,0,2,2,False,2
+C-LCC-L-L-L,Private doors shut,0,2,2,False,2
+C-LCC-L-L-D,Private doors shut,0,2,2,False,2
+C-LCC-L-X-B1,Private doors shut,0,2,1,False,2
+C-LCC-L-X-B2,Private doors shut,0,2,1,False,2
+C-LCC-L-X-B3,Private doors shut,0,2,1,False,2
+C-LCC-L-X-C,Private doors shut,0,2,3,False,2
+C-LCC-L-X-L,Private doors shut,0,2,2,False,2
+C-LCC-L-X-D,Private doors shut,0,2,3,False,2
+C-LCC-X-C-B1,Private doors shut,0,2,1,False,2
+C-LCC-X-C-B2,Private doors shut,0,2,1,False,2
+C-LCC-X-C-B3,Private doors shut,0,2,1,False,2
+C-LCC-X-C-C,Private doors shut,0,2,3,False,2
+C-LCC-X-C-L,Private doors shut,0,2,2,False,2
+C-LCC-X-C-D,Private doors shut,0,2,2,False,2
+C-LCC-X-L-B1,Private doors shut,0,2,1,False,2
+C-LCC-X-L-B2,Private doors shut,0,2,1,False,2
+C-LCC-X-L-B3,Private doors shut,0,2,1,False,2
+C-LCC-X-L-C,Private doors shut,0,2,3,False,2
+C-LCC-X-L-L,Private doors shut,0,2,2,False,2
+C-LCC-X-L-D,Private doors shut,0,2,2,False,2
+C-LCC-X-X-B1,Private doors shut,0,2,2,False,2
+C-LCC-X-X-B2,Private doors shut,0,2,2,False,2
+C-LCC-X-X-B3,Private doors shut,0,2,2,False,2
+C-LCC-X-X-C,Private doors shut,0,2,5,False,2
+C-LCC-X-X-L,Private doors shut,0,2,3,False,2
+C-LCC-X-X-D,Private doors shut,0,2,4,False,2
+C-LCL-C-C-B1,Private doors shut,0,2,1,False,2
+C-LCL-C-C-B2,Private doors shut,0,2,1,False,2
+C-LCL-C-C-B3,Private doors shut,0,2,1,False,2
+C-LCL-C-C-C,Private doors shut,0,2,2,False,2
+C-LCL-C-C-L,Private doors shut,0,2,2,False,2
+C-LCL-C-C-D,Private doors shut,0,2,2,False,2
+C-LCL-C-L-B1,Private doors shut,0,2,0,False,2
+C-LCL-C-L-B2,Private doors shut,0,2,0,False,2
+C-LCL-C-L-B3,Private doors shut,0,2,0,False,2
+C-LCL-C-L-C,Private doors shut,0,2,1,False,2
+C-LCL-C-L-L,Private doors shut,0,2,1,False,2
+C-LCL-C-L-D,Private doors shut,0,2,1,False,2
+C-LCL-C-X-B1,Private doors shut,0,2,1,False,2
+C-LCL-C-X-B2,Private doors shut,0,2,1,False,2
+C-LCL-C-X-B3,Private doors shut,0,2,1,False,2
+C-LCL-C-X-C,Private doors shut,0,2,3,False,2
+C-LCL-C-X-L,Private doors shut,0,2,2,False,2
+C-LCL-C-X-D,Private doors shut,0,2,3,False,2
+C-LCL-L-C-B1,Private doors shut,0,2,0,False,2
+C-LCL-L-C-B2,Private doors shut,0,2,0,False,2
+C-LCL-L-C-B3,Private doors shut,0,2,0,False,2
+C-LCL-L-C-C,Private doors shut,0,2,1,False,2
+C-LCL-L-C-L,Private doors shut,0,2,1,False,2
+C-LCL-L-C-D,Private doors shut,0,2,1,False,2
+C-LCL-L-L-B1,Private doors shut,0,2,1,False,2
+C-LCL-L-L-B2,Private doors shut,0,2,1,False,2
+C-LCL-L-L-B3,Private doors shut,0,2,1,False,2
+C-LCL-L-L-C,Private doors shut,0,2,2,False,2
+C-LCL-L-L-L,Private doors shut,0,2,2,False,2
+C-LCL-L-L-D,Private doors shut,0,2,2,False,2
+C-LCL-L-X-B1,Private doors shut,0,2,1,False,2
+C-LCL-L-X-B2,Private doors shut,0,2,1,False,2
+C-LCL-L-X-B3,Private doors shut,0,2,1,False,2
+C-LCL-L-X-C,Private doors shut,0,2,3,False,2
+C-LCL-L-X-L,Private doors shut,0,2,2,False,2
+C-LCL-L-X-D,Private doors shut,0,2,3,False,2
+C-LCL-X-C-B1,Private doors shut,0,2,1,False,2
+C-LCL-X-C-B2,Private doors shut,0,2,1,False,2
+C-LCL-X-C-B3,Private doors shut,0,2,1,False,2
+C-LCL-X-C-C,Private doors shut,0,2,3,False,2
+C-LCL-X-C-L,Private doors shut,0,2,2,False,2
+C-LCL-X-C-D,Private doors shut,0,2,2,False,2
+C-LCL-X-L-B1,Private doors shut,0,2,1,False,2
+C-LCL-X-L-B2,Private doors shut,0,2,1,False,2
+C-LCL-X-L-B3,Private doors shut,0,2,1,False,2
+C-LCL-X-L-C,Private doors shut,0,2,3,False,2
+C-LCL-X-L-L,Private doors shut,0,2,2,False,2
+C-LCL-X-L-D,Private doors shut,0,2,2,False,2
+C-LCL-X-X-B1,Private doors shut,0,2,2,False,2
+C-LCL-X-X-B2,Private doors shut,0,2,2,False,2
+C-LCL-X-X-B3,Private doors shut,0,2,2,False,2
+C-LCL-X-X-C,Private doors shut,0,2,5,False,2
+C-LCL-X-X-L,Private doors shut,0,2,3,False,2
+C-LCL-X-X-D,Private doors shut,0,2,4,False,2
+C-LLC-C-C-B1,Private doors shut,0,2,1,False,2
+C-LLC-C-C-B2,Private doors shut,0,2,1,False,2
+C-LLC-C-C-B3,Private doors shut,0,2,1,False,2
+C-LLC-C-C-C,Private doors shut,0,2,2,False,2
+C-LLC-C-C-L,Private doors shut,0,2,2,False,2
+C-LLC-C-C-D,Private doors shut,0,2,2,False,2
+C-LLC-C-L-B1,Private doors shut,0,2,0,False,2
+C-LLC-C-L-B2,Private doors shut,0,2,0,False,2
+C-LLC-C-L-B3,Private doors shut,0,2,0,False,2
+C-LLC-C-L-C,Private doors shut,0,2,1,False,2
+C-LLC-C-L-L,Private doors shut,0,2,1,False,2
+C-LLC-C-L-D,Private doors shut,0,2,1,False,2
+C-LLC-C-X-B1,Private doors shut,0,2,1,False,2
+C-LLC-C-X-B2,Private doors shut,0,2,1,False,2
+C-LLC-C-X-B3,Private doors shut,0,2,1,False,2
+C-LLC-C-X-C,Private doors shut,0,2,3,False,2
+C-LLC-C-X-L,Private doors shut,0,2,2,False,2
+C-LLC-C-X-D,Private doors shut,0,2,3,False,2
+C-LLC-L-C-B1,Private doors shut,0,2,0,False,2
+C-LLC-L-C-B2,Private doors shut,0,2,0,False,2
+C-LLC-L-C-B3,Private doors shut,0,2,0,False,2
+C-LLC-L-C-C,Private doors shut,0,2,1,False,2
+C-LLC-L-C-L,Private doors shut,0,2,1,False,2
+C-LLC-L-C-D,Private doors shut,0,2,1,False,2
+C-LLC-L-L-B1,Private doors shut,0,2,1,False,2
+C-LLC-L-L-B2,Private doors shut,0,2,1,False,2
+C-LLC-L-L-B3,Private doors shut,0,2,1,False,2
+C-LLC-L-L-C,Private doors shut,0,2,2,False,2
+C-LLC-L-L-L,Private doors shut,0,2,2,False,2
+C-LLC-L-L-D,Private doors shut,0,2,2,False,2
+C-LLC-L-X-B1,Private doors shut,0,2,1,False,2
+C-LLC-L-X-B2,Private doors shut,0,2,1,False,2
+C-LLC-L-X-B3,Private doors shut,0,2,1,False,2
+C-LLC-L-X-C,Private doors shut,0,2,3,False,2
+C-LLC-L-X-L,Private doors shut,0,2,2,False,2
+C-LLC-L-X-D,Private doors shut,0,2,3,False,2
+C-LLC-X-C-B1,Private doors shut,0,2,1,False,2
+C-LLC-X-C-B2,Private doors shut,0,2,1,False,2
+C-LLC-X-C-B3,Private doors shut,0,2,1,False,2
+C-LLC-X-C-C,Private doors shut,0,2,3,False,2
+C-LLC-X-C-L,Private doors shut,0,2,2,False,2
+C-LLC-X-C-D,Private doors shut,0,2,2,False,2
+C-LLC-X-L-B1,Private doors shut,0,2,1,False,2
+C-LLC-X-L-B2,Private doors shut,0,2,1,False,2
+C-LLC-X-L-B3,Private doors shut,0,2,1,False,2
+C-LLC-X-L-C,Private doors shut,0,2,3,False,2
+C-LLC-X-L-L,Private doors shut,0,2,2,False,2
+C-LLC-X-L-D,Private doors shut,0,2,2,False,2
+C-LLC-X-X-B1,Private doors shut,0,2,2,False,2
+C-LLC-X-X-B2,Private doors shut,0,2,2,False,2
+C-LLC-X-X-B3,Private doors shut,0,2,2,False,2
+C-LLC-X-X-C,Private doors shut,0,2,5,False,2
+C-LLC-X-X-L,Private doors shut,0,2,3,False,2
+C-LLC-X-X-D,Private doors shut,0,2,4,False,2
+C-LLL-C-C-B1,Private doors shut,0,2,1,False,2
+C-LLL-C-C-B2,Private doors shut,0,2,1,False,2
+C-LLL-C-C-B3,Private doors shut,0,2,1,False,2
+C-LLL-C-C-C,Private doors shut,0,2,2,False,2
+C-LLL-C-C-L,Private doors shut,0,2,2,False,2
+C-LLL-C-C-D,Private doors shut,0,2,2,False,2
+C-LLL-C-L-B1,Private doors shut,0,2,0,False,2
+C-LLL-C-L-B2,Private doors shut,0,2,0,False,2
+C-LLL-C-L-B3,Private doors shut,0,2,0,False,2
+C-LLL-C-L-C,Private doors shut,0,2,1,False,2
+C-LLL-C-L-L,Private doors shut,0,2,1,False,2
+C-LLL-C-L-D,Private doors shut,0,2,1,False,2
+C-LLL-C-X-B1,Private doors shut,0,2,1,False,2
+C-LLL-C-X-B2,Private doors shut,0,2,1,False,2
+C-LLL-C-X-B3,Private doors shut,0,2,1,False,2
+C-LLL-C-X-C,Private doors shut,0,2,3,False,2
+C-LLL-C-X-L,Private doors shut,0,2,2,False,2
+C-LLL-C-X-D,Private doors shut,0,2,3,False,2
+C-LLL-L-C-B1,Private doors shut,0,2,0,False,2
+C-LLL-L-C-B2,Private doors shut,0,2,0,False,2
+C-LLL-L-C-B3,Private doors shut,0,2,0,False,2
+C-LLL-L-C-C,Private doors shut,0,2,1,False,2
+C-LLL-L-C-L,Private doors shut,0,2,1,False,2
+C-LLL-L-C-D,Private doors shut,0,2,1,False,2
+C-LLL-L-L-B1,Private doors shut,0,2,1,False,2
+C-LLL-L-L-B2,Private doors shut,0,2,1,False,2
+C-LLL-L-L-B3,Private doors shut,0,2,1,False,2
+C-LLL-L-L-C,Private doors shut,0,2,2,False,2
+C-LLL-L-L-L,Private doors shut,0,2,2,False,2
+C-LLL-L-L-D,Private doors shut,0,2,2,False,2
+C-LLL-L-X-B1,Private doors shut,0,2,1,False,2
+C-LLL-L-X-B2,Private doors shut,0,2,1,False,2
+C-LLL-L-X-B3,Private doors shut,0,2,1,False,2
+C-LLL-L-X-C,Private doors shut,0,2,3,False,2
+C-LLL-L-X-L,Private doors shut,0,2,2,False,2
+C-LLL-L-X-D,Private doors shut,0,2,3,False,2
+C-LLL-X-C-B1,Private doors shut,0,2,1,False,2
+C-LLL-X-C-B2,Private doors shut,0,2,1,False,2
+C-LLL-X-C-B3,Private doors shut,0,2,1,False,2
+C-LLL-X-C-C,Private doors shut,0,2,3,False,2
+C-LLL-X-C-L,Private doors shut,0,2,2,False,2
+C-LLL-X-C-D,Private doors shut,0,2,2,False,2
+C-LLL-X-L-B1,Private doors shut,0,2,1,False,2
+C-LLL-X-L-B2,Private doors shut,0,2,1,False,2
+C-LLL-X-L-B3,Private doors shut,0,2,1,False,2
+C-LLL-X-L-C,Private doors shut,0,2,3,False,2
+C-LLL-X-L-L,Private doors shut,0,2,2,False,2
+C-LLL-X-L-D,Private doors shut,0,2,2,False,2
+C-LLL-X-X-B1,Private doors shut,0,2,2,False,2
+C-LLL-X-X-B2,Private doors shut,0,2,2,False,2
+C-LLL-X-X-B3,Private doors shut,0,2,2,False,2
+C-LLL-X-X-C,Private doors shut,0,2,5,False,2
+C-LLL-X-X-L,Private doors shut,0,2,3,False,2
+C-LLL-X-X-D,Private doors shut,0,2,4,False,2
+L-CCC-C-C-B1,Private doors shut,0,2,1,False,2
+L-CCC-C-C-B2,Private doors shut,0,2,1,False,2
+L-CCC-C-C-B3,Private doors shut,0,2,1,False,2
+L-CCC-C-C-C,Private doors shut,0,2,2,False,2
+L-CCC-C-C-L,Private doors shut,0,2,2,False,2
+L-CCC-C-C-D,Private doors shut,0,2,2,False,2
+L-CCC-C-L-B1,Private doors shut,0,2,0,False,2
+L-CCC-C-L-B2,Private doors shut,0,2,0,False,2
+L-CCC-C-L-B3,Private doors shut,0,2,0,False,2
+L-CCC-C-L-C,Private doors shut,0,2,1,False,2
+L-CCC-C-L-L,Private doors shut,0,2,1,False,2
+L-CCC-C-L-D,Private doors shut,0,2,1,False,2
+L-CCC-C-X-B1,Private doors shut,0,2,1,False,2
+L-CCC-C-X-B2,Private doors shut,0,2,1,False,2
+L-CCC-C-X-B3,Private doors shut,0,2,1,False,2
+L-CCC-C-X-C,Private doors shut,0,2,3,False,2
+L-CCC-C-X-L,Private doors shut,0,2,2,False,2
+L-CCC-C-X-D,Private doors shut,0,2,3,False,2
+L-CCC-L-C-B1,Private doors shut,0,2,0,False,2
+L-CCC-L-C-B2,Private doors shut,0,2,0,False,2
+L-CCC-L-C-B3,Private doors shut,0,2,0,False,2
+L-CCC-L-C-C,Private doors shut,0,2,1,False,2
+L-CCC-L-C-L,Private doors shut,0,2,1,False,2
+L-CCC-L-C-D,Private doors shut,0,2,1,False,2
+L-CCC-L-L-B1,Private doors shut,0,2,1,False,2
+L-CCC-L-L-B2,Private doors shut,0,2,1,False,2
+L-CCC-L-L-B3,Private doors shut,0,2,1,False,2
+L-CCC-L-L-C,Private doors shut,0,2,2,False,2
+L-CCC-L-L-L,Private doors shut,0,2,2,False,2
+L-CCC-L-L-D,Private doors shut,0,2,2,False,2
+L-CCC-L-X-B1,Private doors shut,0,2,1,False,2
+L-CCC-L-X-B2,Private doors shut,0,2,1,False,2
+L-CCC-L-X-B3,Private doors shut,0,2,1,False,2
+L-CCC-L-X-C,Private doors shut,0,2,3,False,2
+L-CCC-L-X-L,Private doors shut,0,2,2,False,2
+L-CCC-L-X-D,Private doors shut,0,2,3,False,2
+L-CCC-X-C-B1,Private doors shut,0,2,1,False,2
+L-CCC-X-C-B2,Private doors shut,0,2,1,False,2
+L-CCC-X-C-B3,Private doors shut,0,2,1,False,2
+L-CCC-X-C-C,Private doors shut,0,2,3,False,2
+L-CCC-X-C-L,Private doors shut,0,2,2,False,2
+L-CCC-X-C-D,Private doors shut,0,2,2,False,2
+L-CCC-X-L-B1,Private doors shut,0,2,1,False,2
+L-CCC-X-L-B2,Private doors shut,0,2,1,False,2
+L-CCC-X-L-B3,Private doors shut,0,2,1,False,2
+L-CCC-X-L-C,Private doors shut,0,2,3,False,2
+L-CCC-X-L-L,Private doors shut,0,2,2,False,2
+L-CCC-X-L-D,Private doors shut,0,2,2,False,2
+L-CCC-X-X-B1,Private doors shut,0,2,2,False,2
+L-CCC-X-X-B2,Private doors shut,0,2,2,False,2
+L-CCC-X-X-B3,Private doors shut,0,2,2,False,2
+L-CCC-X-X-C,Private doors shut,0,2,5,False,2
+L-CCC-X-X-L,Private doors shut,0,2,3,False,2
+L-CCC-X-X-D,Private doors shut,0,2,4,False,2
+L-CCL-C-C-B1,Private doors shut,0,2,1,False,2
+L-CCL-C-C-B2,Private doors shut,0,2,1,False,2
+L-CCL-C-C-B3,Private doors shut,0,2,1,False,2
+L-CCL-C-C-C,Private doors shut,0,2,2,False,2
+L-CCL-C-C-L,Private doors shut,0,2,2,False,2
+L-CCL-C-C-D,Private doors shut,0,2,2,False,2
+L-CCL-C-L-B1,Private doors shut,0,2,0,False,2
+L-CCL-C-L-B2,Private doors shut,0,2,0,False,2
+L-CCL-C-L-B3,Private doors shut,0,2,0,False,2
+L-CCL-C-L-C,Private doors shut,0,2,1,False,2
+L-CCL-C-L-L,Private doors shut,0,2,1,False,2
+L-CCL-C-L-D,Private doors shut,0,2,1,False,2
+L-CCL-C-X-B1,Private doors shut,0,2,1,False,2
+L-CCL-C-X-B2,Private doors shut,0,2,1,False,2
+L-CCL-C-X-B3,Private doors shut,0,2,1,False,2
+L-CCL-C-X-C,Private doors shut,0,2,3,False,2
+L-CCL-C-X-L,Private doors shut,0,2,2,False,2
+L-CCL-C-X-D,Private doors shut,0,2,3,False,2
+L-CCL-L-C-B1,Private doors shut,0,2,0,False,2
+L-CCL-L-C-B2,Private doors shut,0,2,0,False,2
+L-CCL-L-C-B3,Private doors shut,0,2,0,False,2
+L-CCL-L-C-C,Private doors shut,0,2,1,False,2
+L-CCL-L-C-L,Private doors shut,0,2,1,False,2
+L-CCL-L-C-D,Private doors shut,0,2,1,False,2
+L-CCL-L-L-B1,Private doors shut,0,2,1,False,2
+L-CCL-L-L-B2,Private doors shut,0,2,1,False,2
+L-CCL-L-L-B3,Private doors shut,0,2,1,False,2
+L-CCL-L-L-C,Private doors shut,0,2,2,False,2
+L-CCL-L-L-L,Private doors shut,0,2,2,False,2
+L-CCL-L-L-D,Private doors shut,0,2,2,False,2
+L-CCL-L-X-B1,Private doors shut,0,2,1,False,2
+L-CCL-L-X-B2,Private doors shut,0,2,1,False,2
+L-CCL-L-X-B3,Private doors shut,0,2,1,False,2
+L-CCL-L-X-C,Private doors shut,0,2,3,False,2
+L-CCL-L-X-L,Private doors shut,0,2,2,False,2
+L-CCL-L-X-D,Private doors shut,0,2,3,False,2
+L-CCL-X-C-B1,Private doors shut,0,2,1,False,2
+L-CCL-X-C-B2,Private doors shut,0,2,1,False,2
+L-CCL-X-C-B3,Private doors shut,0,2,1,False,2
+L-CCL-X-C-C,Private doors shut,0,2,3,False,2
+L-CCL-X-C-L,Private doors shut,0,2,2,False,2
+L-CCL-X-C-D,Private doors shut,0,2,2,False,2
+L-CCL-X-L-B1,Private doors shut,0,2,1,False,2
+L-CCL-X-L-B2,Private doors shut,0,2,1,False,2
+L-CCL-X-L-B3,Private doors shut,0,2,1,False,2
+L-CCL-X-L-C,Private doors shut,0,2,3,False,2
+L-CCL-X-L-L,Private doors shut,0,2,2,False,2
+L-CCL-X-L-D,Private doors shut,0,2,2,False,2
+L-CCL-X-X-B1,Private doors shut,0,2,2,False,2
+L-CCL-X-X-B2,Private doors shut,0,2,2,False,2
+L-CCL-X-X-B3,Private doors shut,0,2,2,False,2
+L-CCL-X-X-C,Private doors shut,0,2,5,False,2
+L-CCL-X-X-L,Private doors shut,0,2,3,False,2
+L-CCL-X-X-D,Private doors shut,0,2,4,False,2
+L-CLC-C-C-B1,Private doors shut,0,2,1,False,2
+L-CLC-C-C-B2,Private doors shut,0,2,1,False,2
+L-CLC-C-C-B3,Private doors shut,0,2,1,False,2
+L-CLC-C-C-C,Private doors shut,0,2,2,False,2
+L-CLC-C-C-L,Private doors shut,0,2,2,False,2
+L-CLC-C-C-D,Private doors shut,0,2,2,False,2
+L-CLC-C-L-B1,Private doors shut,0,2,0,False,2
+L-CLC-C-L-B2,Private doors shut,0,2,0,False,2
+L-CLC-C-L-B3,Private doors shut,0,2,0,False,2
+L-CLC-C-L-C,Private doors shut,0,2,1,False,2
+L-CLC-C-L-L,Private doors shut,0,2,1,False,2
+L-CLC-C-L-D,Private doors shut,0,2,1,False,2
+L-CLC-C-X-B1,Private doors shut,0,2,1,False,2
+L-CLC-C-X-B2,Private doors shut,0,2,1,False,2
+L-CLC-C-X-B3,Private doors shut,0,2,1,False,2
+L-CLC-C-X-C,Private doors shut,0,2,3,False,2
+L-CLC-C-X-L,Private doors shut,0,2,2,False,2
+L-CLC-C-X-D,Private doors shut,0,2,3,False,2
+L-CLC-L-C-B1,Private doors shut,0,2,0,False,2
+L-CLC-L-C-B2,Private doors shut,0,2,0,False,2
+L-CLC-L-C-B3,Private doors shut,0,2,0,False,2
+L-CLC-L-C-C,Private doors shut,0,2,1,False,2
+L-CLC-L-C-L,Private doors shut,0,2,1,False,2
+L-CLC-L-C-D,Private doors shut,0,2,1,False,2
+L-CLC-L-L-B1,Private doors shut,0,2,1,False,2
+L-CLC-L-L-B2,Private doors shut,0,2,1,False,2
+L-CLC-L-L-B3,Private doors shut,0,2,1,False,2
+L-CLC-L-L-C,Private doors shut,0,2,2,False,2
+L-CLC-L-L-L,Private doors shut,0,2,2,False,2
+L-CLC-L-L-D,Private doors shut,0,2,2,False,2
+L-CLC-L-X-B1,Private doors shut,0,2,1,False,2
+L-CLC-L-X-B2,Private doors shut,0,2,1,False,2
+L-CLC-L-X-B3,Private doors shut,0,2,1,False,2
+L-CLC-L-X-C,Private doors shut,0,2,3,False,2
+L-CLC-L-X-L,Private doors shut,0,2,2,False,2
+L-CLC-L-X-D,Private doors shut,0,2,3,False,2
+L-CLC-X-C-B1,Private doors shut,0,2,1,False,2
+L-CLC-X-C-B2,Private doors shut,0,2,1,False,2
+L-CLC-X-C-B3,Private doors shut,0,2,1,False,2
+L-CLC-X-C-C,Private doors shut,0,2,3,False,2
+L-CLC-X-C-L,Private doors shut,0,2,2,False,2
+L-CLC-X-C-D,Private doors shut,0,2,2,False,2
+L-CLC-X-L-B1,Private doors shut,0,2,1,False,2
+L-CLC-X-L-B2,Private doors shut,0,2,1,False,2
+L-CLC-X-L-B3,Private doors shut,0,2,1,False,2
+L-CLC-X-L-C,Private doors shut,0,2,3,False,2
+L-CLC-X-L-L,Private doors shut,0,2,2,False,2
+L-CLC-X-L-D,Private doors shut,0,2,2,False,2
+L-CLC-X-X-B1,Private doors shut,0,2,2,False,2
+L-CLC-X-X-B2,Private doors shut,0,2,2,False,2
+L-CLC-X-X-B3,Private doors shut,0,2,2,False,2
+L-CLC-X-X-C,Private doors shut,0,2,5,False,2
+L-CLC-X-X-L,Private doors shut,0,2,3,False,2
+L-CLC-X-X-D,Private doors shut,0,2,4,False,2
+L-CLL-C-C-B1,Private doors shut,0,2,1,False,2
+L-CLL-C-C-B2,Private doors shut,0,2,1,False,2
+L-CLL-C-C-B3,Private doors shut,0,2,1,False,2
+L-CLL-C-C-C,Private doors shut,0,2,2,False,2
+L-CLL-C-C-L,Private doors shut,0,2,2,False,2
+L-CLL-C-C-D,Private doors shut,0,2,2,False,2
+L-CLL-C-L-B1,Private doors shut,0,2,0,False,2
+L-CLL-C-L-B2,Private doors shut,0,2,0,False,2
+L-CLL-C-L-B3,Private doors shut,0,2,0,False,2
+L-CLL-C-L-C,Private doors shut,0,2,1,False,2
+L-CLL-C-L-L,Private doors shut,0,2,1,False,2
+L-CLL-C-L-D,Private doors shut,0,2,1,False,2
+L-CLL-C-X-B1,Private doors shut,0,2,1,False,2
+L-CLL-C-X-B2,Private doors shut,0,2,1,False,2
+L-CLL-C-X-B3,Private doors shut,0,2,1,False,2
+L-CLL-C-X-C,Private doors shut,0,2,3,False,2
+L-CLL-C-X-L,Private doors shut,0,2,2,False,2
+L-CLL-C-X-D,Private doors shut,0,2,3,False,2
+L-CLL-L-C-B1,Private doors shut,0,2,0,False,2
+L-CLL-L-C-B2,Private doors shut,0,2,0,False,2
+L-CLL-L-C-B3,Private doors shut,0,2,0,False,2
+L-CLL-L-C-C,Private doors shut,0,2,1,False,2
+L-CLL-L-C-L,Private doors shut,0,2,1,False,2
+L-CLL-L-C-D,Private doors shut,0,2,1,False,2
+L-CLL-L-L-B1,Private doors shut,0,2,1,False,2
+L-CLL-L-L-B2,Private doors shut,0,2,1,False,2
+L-CLL-L-L-B3,Private doors shut,0,2,1,False,2
+L-CLL-L-L-C,Private doors shut,0,2,2,False,2
+L-CLL-L-L-L,Private doors shut,0,2,2,False,2
+L-CLL-L-L-D,Private doors shut,0,2,2,False,2
+L-CLL-L-X-B1,Private doors shut,0,2,1,False,2
+L-CLL-L-X-B2,Private doors shut,0,2,1,False,2
+L-CLL-L-X-B3,Private doors shut,0,2,1,False,2
+L-CLL-L-X-C,Private doors shut,0,2,3,False,2
+L-CLL-L-X-L,Private doors shut,0,2,2,False,2
+L-CLL-L-X-D,Private doors shut,0,2,3,False,2
+L-CLL-X-C-B1,Private doors shut,0,2,1,False,2
+L-CLL-X-C-B2,Private doors shut,0,2,1,False,2
+L-CLL-X-C-B3,Private doors shut,0,2,1,False,2
+L-CLL-X-C-C,Private doors shut,0,2,3,False,2
+L-CLL-X-C-L,Private doors shut,0,2,2,False,2
+L-CLL-X-C-D,Private doors shut,0,2,2,False,2
+L-CLL-X-L-B1,Private doors shut,0,2,1,False,2
+L-CLL-X-L-B2,Private doors shut,0,2,1,False,2
+L-CLL-X-L-B3,Private doors shut,0,2,1,False,2
+L-CLL-X-L-C,Private doors shut,0,2,3,False,2
+L-CLL-X-L-L,Private doors shut,0,2,2,False,2
+L-CLL-X-L-D,Private doors shut,0,2,2,False,2
+L-CLL-X-X-B1,Private doors shut,0,2,2,False,2
+L-CLL-X-X-B2,Private doors shut,0,2,2,False,2
+L-CLL-X-X-B3,Private doors shut,0,2,2,False,2
+L-CLL-X-X-C,Private doors shut,0,2,5,False,2
+L-CLL-X-X-L,Private doors shut,0,2,3,False,2
+L-CLL-X-X-D,Private doors shut,0,2,4,False,2
+L-LCC-C-C-B1,Private doors shut,0,2,1,False,2
+L-LCC-C-C-B2,Private doors shut,0,2,1,False,2
+L-LCC-C-C-B3,Private doors shut,0,2,1,False,2
+L-LCC-C-C-C,Private doors shut,0,2,2,False,2
+L-LCC-C-C-L,Private doors shut,0,2,2,False,2
+L-LCC-C-C-D,Private doors shut,0,2,2,False,2
+L-LCC-C-L-B1,Private doors shut,0,2,0,False,2
+L-LCC-C-L-B2,Private doors shut,0,2,0,False,2
+L-LCC-C-L-B3,Private doors shut,0,2,0,False,2
+L-LCC-C-L-C,Private doors shut,0,2,1,False,2
+L-LCC-C-L-L,Private doors shut,0,2,1,False,2
+L-LCC-C-L-D,Private doors shut,0,2,1,False,2
+L-LCC-C-X-B1,Private doors shut,0,2,1,False,2
+L-LCC-C-X-B2,Private doors shut,0,2,1,False,2
+L-LCC-C-X-B3,Private doors shut,0,2,1,False,2
+L-LCC-C-X-C,Private doors shut,0,2,3,False,2
+L-LCC-C-X-L,Private doors shut,0,2,2,False,2
+L-LCC-C-X-D,Private doors shut,0,2,3,False,2
+L-LCC-L-C-B1,Private doors shut,0,2,0,False,2
+L-LCC-L-C-B2,Private doors shut,0,2,0,False,2
+L-LCC-L-C-B3,Private doors shut,0,2,0,False,2
+L-LCC-L-C-C,Private doors shut,0,2,1,False,2
+L-LCC-L-C-L,Private doors shut,0,2,1,False,2
+L-LCC-L-C-D,Private doors shut,0,2,1,False,2
+L-LCC-L-L-B1,Private doors shut,0,2,1,False,2
+L-LCC-L-L-B2,Private doors shut,0,2,1,False,2
+L-LCC-L-L-B3,Private doors shut,0,2,1,False,2
+L-LCC-L-L-C,Private doors shut,0,2,2,False,2
+L-LCC-L-L-L,Private doors shut,0,2,2,False,2
+L-LCC-L-L-D,Private doors shut,0,2,2,False,2
+L-LCC-L-X-B1,Private doors shut,0,2,1,False,2
+L-LCC-L-X-B2,Private doors shut,0,2,1,False,2
+L-LCC-L-X-B3,Private doors shut,0,2,1,False,2
+L-LCC-L-X-C,Private doors shut,0,2,3,False,2
+L-LCC-L-X-L,Private doors shut,0,2,2,False,2
+L-LCC-L-X-D,Private doors shut,0,2,3,False,2
+L-LCC-X-C-B1,Private doors shut,0,2,1,False,2
+L-LCC-X-C-B2,Private doors shut,0,2,1,False,2
+L-LCC-X-C-B3,Private doors shut,0,2,1,False,2
+L-LCC-X-C-C,Private doors shut,0,2,3,False,2
+L-LCC-X-C-L,Private doors shut,0,2,2,False,2
+L-LCC-X-C-D,Private doors shut,0,2,2,False,2
+L-LCC-X-L-B1,Private doors shut,0,2,1,False,2
+L-LCC-X-L-B2,Private doors shut,0,2,1,False,2
+L-LCC-X-L-B3,Private doors shut,0,2,1,False,2
+L-LCC-X-L-C,Private doors shut,0,2,3,False,2
+L-LCC-X-L-L,Private doors shut,0,2,2,False,2
+L-LCC-X-L-D,Private doors shut,0,2,2,False,2
+L-LCC-X-X-B1,Private doors shut,0,2,2,False,2
+L-LCC-X-X-B2,Private doors shut,0,2,2,False,2
+L-LCC-X-X-B3,Private doors shut,0,2,2,False,2
+L-LCC-X-X-C,Private doors shut,0,2,5,False,2
+L-LCC-X-X-L,Private doors shut,0,2,3,False,2
+L-LCC-X-X-D,Private doors shut,0,2,4,False,2
+L-LCL-C-C-B1,Private doors shut,0,2,1,False,2
+L-LCL-C-C-B2,Private doors shut,0,2,1,False,2
+L-LCL-C-C-B3,Private doors shut,0,2,1,False,2
+L-LCL-C-C-C,Private doors shut,0,2,2,False,2
+L-LCL-C-C-L,Private doors shut,0,2,2,False,2
+L-LCL-C-C-D,Private doors shut,0,2,2,False,2
+L-LCL-C-L-B1,Private doors shut,0,2,0,False,2
+L-LCL-C-L-B2,Private doors shut,0,2,0,False,2
+L-LCL-C-L-B3,Private doors shut,0,2,0,False,2
+L-LCL-C-L-C,Private doors shut,0,2,1,False,2
+L-LCL-C-L-L,Private doors shut,0,2,1,False,2
+L-LCL-C-L-D,Private doors shut,0,2,1,False,2
+L-LCL-C-X-B1,Private doors shut,0,2,1,False,2
+L-LCL-C-X-B2,Private doors shut,0,2,1,False,2
+L-LCL-C-X-B3,Private doors shut,0,2,1,False,2
+L-LCL-C-X-C,Private doors shut,0,2,3,False,2
+L-LCL-C-X-L,Private doors shut,0,2,2,False,2
+L-LCL-C-X-D,Private doors shut,0,2,3,False,2
+L-LCL-L-C-B1,Private doors shut,0,2,0,False,2
+L-LCL-L-C-B2,Private doors shut,0,2,0,False,2
+L-LCL-L-C-B3,Private doors shut,0,2,0,False,2
+L-LCL-L-C-C,Private doors shut,0,2,1,False,2
+L-LCL-L-C-L,Private doors shut,0,2,1,False,2
+L-LCL-L-C-D,Private doors shut,0,2,1,False,2
+L-LCL-L-L-B1,Private doors shut,0,2,1,False,2
+L-LCL-L-L-B2,Private doors shut,0,2,1,False,2
+L-LCL-L-L-B3,Private doors shut,0,2,1,False,2
+L-LCL-L-L-C,Private doors shut,0,2,2,False,2
+L-LCL-L-L-L,Private doors shut,0,2,2,False,2
+L-LCL-L-L-D,Private doors shut,0,2,2,False,2
+L-LCL-L-X-B1,Private doors shut,0,2,1,False,2
+L-LCL-L-X-B2,Private doors shut,0,2,1,False,2
+L-LCL-L-X-B3,Private doors shut,0,2,1,False,2
+L-LCL-L-X-C,Private doors shut,0,2,3,False,2
+L-LCL-L-X-L,Private doors shut,0,2,2,False,2
+L-LCL-L-X-D,Private doors shut,0,2,3,False,2
+L-LCL-X-C-B1,Private doors shut,0,2,1,False,2
+L-LCL-X-C-B2,Private doors shut,0,2,1,False,2
+L-LCL-X-C-B3,Private doors shut,0,2,1,False,2
+L-LCL-X-C-C,Private doors shut,0,2,3,False,2
+L-LCL-X-C-L,Private doors shut,0,2,2,False,2
+L-LCL-X-C-D,Private doors shut,0,2,2,False,2
+L-LCL-X-L-B1,Private doors shut,0,2,1,False,2
+L-LCL-X-L-B2,Private doors shut,0,2,1,False,2
+L-LCL-X-L-B3,Private doors shut,0,2,1,False,2
+L-LCL-X-L-C,Private doors shut,0,2,3,False,2
+L-LCL-X-L-L,Private doors shut,0,2,2,False,2
+L-LCL-X-L-D,Private doors shut,0,2,2,False,2
+L-LCL-X-X-B1,Private doors shut,0,2,2,False,2
+L-LCL-X-X-B2,Private doors shut,0,2,2,False,2
+L-LCL-X-X-B3,Private doors shut,0,2,2,False,2
+L-LCL-X-X-C,Private doors shut,0,2,5,False,2
+L-LCL-X-X-L,Private doors shut,0,2,3,False,2
+L-LCL-X-X-D,Private doors shut,0,2,4,False,2
+L-LLC-C-C-B1,Private doors shut,0,2,1,False,2
+L-LLC-C-C-B2,Private doors shut,0,2,1,False,2
+L-LLC-C-C-B3,Private doors shut,0,2,1,False,2
+L-LLC-C-C-C,Private doors shut,0,2,2,False,2
+L-LLC-C-C-L,Private doors shut,0,2,2,False,2
+L-LLC-C-C-D,Private doors shut,0,2,2,False,2
+L-LLC-C-L-B1,Private doors shut,0,2,0,False,2
+L-LLC-C-L-B2,Private doors shut,0,2,0,False,2
+L-LLC-C-L-B3,Private doors shut,0,2,0,False,2
+L-LLC-C-L-C,Private doors shut,0,2,1,False,2
+L-LLC-C-L-L,Private doors shut,0,2,1,False,2
+L-LLC-C-L-D,Private doors shut,0,2,1,False,2
+L-LLC-C-X-B1,Private doors shut,0,2,1,False,2
+L-LLC-C-X-B2,Private doors shut,0,2,1,False,2
+L-LLC-C-X-B3,Private doors shut,0,2,1,False,2
+L-LLC-C-X-C,Private doors shut,0,2,3,False,2
+L-LLC-C-X-L,Private doors shut,0,2,2,False,2
+L-LLC-C-X-D,Private doors shut,0,2,3,False,2
+L-LLC-L-C-B1,Private doors shut,0,2,0,False,2
+L-LLC-L-C-B2,Private doors shut,0,2,0,False,2
+L-LLC-L-C-B3,Private doors shut,0,2,0,False,2
+L-LLC-L-C-C,Private doors shut,0,2,1,False,2
+L-LLC-L-C-L,Private doors shut,0,2,1,False,2
+L-LLC-L-C-D,Private doors shut,0,2,1,False,2
+L-LLC-L-L-B1,Private doors shut,0,2,1,False,2
+L-LLC-L-L-B2,Private doors shut,0,2,1,False,2
+L-LLC-L-L-B3,Private doors shut,0,2,1,False,2
+L-LLC-L-L-C,Private doors shut,0,2,2,False,2
+L-LLC-L-L-L,Private doors shut,0,2,2,False,2
+L-LLC-L-L-D,Private doors shut,0,2,2,False,2
+L-LLC-L-X-B1,Private doors shut,0,2,1,False,2
+L-LLC-L-X-B2,Private doors shut,0,2,1,False,2
+L-LLC-L-X-B3,Private doors shut,0,2,1,False,2
+L-LLC-L-X-C,Private doors shut,0,2,3,False,2
+L-LLC-L-X-L,Private doors shut,0,2,2,False,2
+L-LLC-L-X-D,Private doors shut,0,2,3,False,2
+L-LLC-X-C-B1,Private doors shut,0,2,1,False,2
+L-LLC-X-C-B2,Private doors shut,0,2,1,False,2
+L-LLC-X-C-B3,Private doors shut,0,2,1,False,2
+L-LLC-X-C-C,Private doors shut,0,2,3,False,2
+L-LLC-X-C-L,Private doors shut,0,2,2,False,2
+L-LLC-X-C-D,Private doors shut,0,2,2,False,2
+L-LLC-X-L-B1,Private doors shut,0,2,1,False,2
+L-LLC-X-L-B2,Private doors shut,0,2,1,False,2
+L-LLC-X-L-B3,Private doors shut,0,2,1,False,2
+L-LLC-X-L-C,Private doors shut,0,2,3,False,2
+L-LLC-X-L-L,Private doors shut,0,2,2,False,2
+L-LLC-X-L-D,Private doors shut,0,2,2,False,2
+L-LLC-X-X-B1,Private doors shut,0,2,2,False,2
+L-LLC-X-X-B2,Private doors shut,0,2,2,False,2
+L-LLC-X-X-B3,Private doors shut,0,2,2,False,2
+L-LLC-X-X-C,Private doors shut,0,2,5,False,2
+L-LLC-X-X-L,Private doors shut,0,2,3,False,2
+L-LLC-X-X-D,Private doors shut,0,2,4,False,2
+L-LLL-C-C-B1,Private doors shut,0,2,1,False,2
+L-LLL-C-C-B2,Private doors shut,0,2,1,False,2
+L-LLL-C-C-B3,Private doors shut,0,2,1,False,2
+L-LLL-C-C-C,Private doors shut,0,2,2,False,2
+L-LLL-C-C-L,Private doors shut,0,2,2,False,2
+L-LLL-C-C-D,Private doors shut,0,2,2,False,2
+L-LLL-C-L-B1,Private doors shut,0,2,0,False,2
+L-LLL-C-L-B2,Private doors shut,0,2,0,False,2
+L-LLL-C-L-B3,Private doors shut,0,2,0,False,2
+L-LLL-C-L-C,Private doors shut,0,2,1,False,2
+L-LLL-C-L-L,Private doors shut,0,2,1,False,2
+L-LLL-C-L-D,Private doors shut,0,2,1,False,2
+L-LLL-C-X-B1,Private doors shut,0,2,1,False,2
+L-LLL-C-X-B2,Private doors shut,0,2,1,False,2
+L-LLL-C-X-B3,Private doors shut,0,2,1,False,2
+L-LLL-C-X-C,Private doors shut,0,2,3,False,2
+L-LLL-C-X-L,Private doors shut,0,2,2,False,2
+L-LLL-C-X-D,Private doors shut,0,2,3,False,2
+L-LLL-L-C-B1,Private doors shut,0,2,0,False,2
+L-LLL-L-C-B2,Private doors shut,0,2,0,False,2
+L-LLL-L-C-B3,Private doors shut,0,2,0,False,2
+L-LLL-L-C-C,Private doors shut,0,2,1,False,2
+L-LLL-L-C-L,Private doors shut,0,2,1,False,2
+L-LLL-L-C-D,Private doors shut,0,2,1,False,2
+L-LLL-L-L-B1,Private doors shut,0,2,1,False,2
+L-LLL-L-L-B2,Private doors shut,0,2,1,False,2
+L-LLL-L-L-B3,Private doors shut,0,2,1,False,2
+L-LLL-L-L-C,Private doors shut,0,2,2,False,2
+L-LLL-L-L-L,Private doors shut,0,2,2,False,2
+L-LLL-L-L-D,Private doors shut,0,2,2,False,2
+L-LLL-L-X-B1,Private doors shut,0,2,1,False,2
+L-LLL-L-X-B2,Private doors shut,0,2,1,False,2
+L-LLL-L-X-B3,Private doors shut,0,2,1,False,2
+L-LLL-L-X-C,Private doors shut,0,2,3,False,2
+L-LLL-L-X-L,Private doors shut,0,2,2,False,2
+L-LLL-L-X-D,Private doors shut,0,2,3,False,2
+L-LLL-X-C-B1,Private doors shut,0,2,1,False,2
+L-LLL-X-C-B2,Private doors shut,0,2,1,False,2
+L-LLL-X-C-B3,Private doors shut,0,2,1,False,2
+L-LLL-X-C-C,Private doors shut,0,2,3,False,2
+L-LLL-X-C-L,Private doors shut,0,2,2,False,2
+L-LLL-X-C-D,Private doors shut,0,2,2,False,2
+L-LLL-X-L-B1,Private doors shut,0,2,1,False,2
+L-LLL-X-L-B2,Private doors shut,0,2,1,False,2
+L-LLL-X-L-B3,Private doors shut,0,2,1,False,2
+L-LLL-X-L-C,Private doors shut,0,2,3,False,2
+L-LLL-X-L-L,Private doors shut,0,2,2,False,2
+L-LLL-X-L-D,Private doors shut,0,2,2,False,2
+L-LLL-X-X-B1,Private doors shut,0,2,2,False,2
+L-LLL-X-X-B2,Private doors shut,0,2,2,False,2
+L-LLL-X-X-B3,Private doors shut,0,2,2,False,2
+L-LLL-X-X-C,Private doors shut,0,2,5,False,2
+L-LLL-X-X-L,Private doors shut,0,2,3,False,2
+L-LLL-X-X-D,Private doors shut,0,2,4,False,2
+C-CCC-C-C-B1,Rain,0,0,0,False,2
+C-CCC-C-C-B2,Rain,0,0,0,False,2
+C-CCC-C-C-B3,Rain,0,0,0,False,2
+C-CCC-C-C-C,Rain,0,0,0,False,2
+C-CCC-C-C-L,Rain,0,0,0,False,2
+C-CCC-C-C-D,Rain,0,0,0,False,2
+C-CCC-C-L-B1,Rain,0,0,0,False,2
+C-CCC-C-L-B2,Rain,0,0,0,False,2
+C-CCC-C-L-B3,Rain,0,0,0,False,2
+C-CCC-C-L-C,Rain,0,0,0,False,2
+C-CCC-C-L-L,Rain,0,0,0,False,2
+C-CCC-C-L-D,Rain,0,0,0,False,2
+C-CCC-C-X-B1,Rain,0,0,0,False,2
+C-CCC-C-X-B2,Rain,0,0,0,False,2
+C-CCC-C-X-B3,Rain,0,0,0,False,2
+C-CCC-C-X-C,Rain,0,0,0,False,2
+C-CCC-C-X-L,Rain,0,0,0,False,2
+C-CCC-C-X-D,Rain,0,0,0,False,2
+C-CCC-L-C-B1,Rain,0,0,0,False,2
+C-CCC-L-C-B2,Rain,0,0,0,False,2
+C-CCC-L-C-B3,Rain,0,0,0,False,2
+C-CCC-L-C-C,Rain,0,0,0,False,2
+C-CCC-L-C-L,Rain,0,0,0,False,2
+C-CCC-L-C-D,Rain,0,0,0,False,2
+C-CCC-L-L-B1,Rain,0,0,0,False,2
+C-CCC-L-L-B2,Rain,0,0,0,False,2
+C-CCC-L-L-B3,Rain,0,0,0,False,2
+C-CCC-L-L-C,Rain,0,0,0,False,2
+C-CCC-L-L-L,Rain,0,0,0,False,2
+C-CCC-L-L-D,Rain,0,0,0,False,2
+C-CCC-L-X-B1,Rain,0,0,0,False,2
+C-CCC-L-X-B2,Rain,0,0,0,False,2
+C-CCC-L-X-B3,Rain,0,0,0,False,2
+C-CCC-L-X-C,Rain,0,0,0,False,2
+C-CCC-L-X-L,Rain,0,0,0,False,2
+C-CCC-L-X-D,Rain,0,0,0,False,2
+C-CCC-X-C-B1,Rain,0,0,0,False,2
+C-CCC-X-C-B2,Rain,0,0,0,False,2
+C-CCC-X-C-B3,Rain,0,0,0,False,2
+C-CCC-X-C-C,Rain,0,0,0,False,2
+C-CCC-X-C-L,Rain,0,0,0,False,2
+C-CCC-X-C-D,Rain,0,0,0,False,2
+C-CCC-X-L-B1,Rain,0,0,0,False,2
+C-CCC-X-L-B2,Rain,0,0,0,False,2
+C-CCC-X-L-B3,Rain,0,0,0,False,2
+C-CCC-X-L-C,Rain,0,0,0,False,2
+C-CCC-X-L-L,Rain,0,0,0,False,2
+C-CCC-X-L-D,Rain,0,0,0,False,2
+C-CCC-X-X-B1,Rain,0,0,0,False,2
+C-CCC-X-X-B2,Rain,0,0,0,False,2
+C-CCC-X-X-B3,Rain,0,0,0,False,2
+C-CCC-X-X-C,Rain,0,0,0,False,2
+C-CCC-X-X-L,Rain,0,0,0,False,2
+C-CCC-X-X-D,Rain,0,0,0,False,2
+C-CCL-C-C-B1,Rain,0,0,0,False,2
+C-CCL-C-C-B2,Rain,0,0,0,False,2
+C-CCL-C-C-B3,Rain,0,0,0,False,2
+C-CCL-C-C-C,Rain,0,0,0,False,2
+C-CCL-C-C-L,Rain,0,0,0,False,2
+C-CCL-C-C-D,Rain,0,0,0,False,2
+C-CCL-C-L-B1,Rain,0,0,0,False,2
+C-CCL-C-L-B2,Rain,0,0,0,False,2
+C-CCL-C-L-B3,Rain,0,0,0,False,2
+C-CCL-C-L-C,Rain,0,0,0,False,2
+C-CCL-C-L-L,Rain,0,0,0,False,2
+C-CCL-C-L-D,Rain,0,0,0,False,2
+C-CCL-C-X-B1,Rain,0,0,0,False,2
+C-CCL-C-X-B2,Rain,0,0,0,False,2
+C-CCL-C-X-B3,Rain,0,0,0,False,2
+C-CCL-C-X-C,Rain,0,0,0,False,2
+C-CCL-C-X-L,Rain,0,0,0,False,2
+C-CCL-C-X-D,Rain,0,0,0,False,2
+C-CCL-L-C-B1,Rain,0,0,0,False,2
+C-CCL-L-C-B2,Rain,0,0,0,False,2
+C-CCL-L-C-B3,Rain,0,0,0,False,2
+C-CCL-L-C-C,Rain,0,0,0,False,2
+C-CCL-L-C-L,Rain,0,0,0,False,2
+C-CCL-L-C-D,Rain,0,0,0,False,2
+C-CCL-L-L-B1,Rain,0,0,0,False,2
+C-CCL-L-L-B2,Rain,0,0,0,False,2
+C-CCL-L-L-B3,Rain,0,0,0,False,2
+C-CCL-L-L-C,Rain,0,0,0,False,2
+C-CCL-L-L-L,Rain,0,0,0,False,2
+C-CCL-L-L-D,Rain,0,0,0,False,2
+C-CCL-L-X-B1,Rain,0,0,0,False,2
+C-CCL-L-X-B2,Rain,0,0,0,False,2
+C-CCL-L-X-B3,Rain,0,0,0,False,2
+C-CCL-L-X-C,Rain,0,0,0,False,2
+C-CCL-L-X-L,Rain,0,0,0,False,2
+C-CCL-L-X-D,Rain,0,0,0,False,2
+C-CCL-X-C-B1,Rain,0,0,0,False,2
+C-CCL-X-C-B2,Rain,0,0,0,False,2
+C-CCL-X-C-B3,Rain,0,0,0,False,2
+C-CCL-X-C-C,Rain,0,0,0,False,2
+C-CCL-X-C-L,Rain,0,0,0,False,2
+C-CCL-X-C-D,Rain,0,0,0,False,2
+C-CCL-X-L-B1,Rain,0,0,0,False,2
+C-CCL-X-L-B2,Rain,0,0,0,False,2
+C-CCL-X-L-B3,Rain,0,0,0,False,2
+C-CCL-X-L-C,Rain,0,0,0,False,2
+C-CCL-X-L-L,Rain,0,0,0,False,2
+C-CCL-X-L-D,Rain,0,0,0,False,2
+C-CCL-X-X-B1,Rain,0,0,0,False,2
+C-CCL-X-X-B2,Rain,0,0,0,False,2
+C-CCL-X-X-B3,Rain,0,0,0,False,2
+C-CCL-X-X-C,Rain,0,0,0,False,2
+C-CCL-X-X-L,Rain,0,0,0,False,2
+C-CCL-X-X-D,Rain,0,0,0,False,2
+C-CLC-C-C-B1,Rain,0,0,0,False,2
+C-CLC-C-C-B2,Rain,0,0,0,False,2
+C-CLC-C-C-B3,Rain,0,0,0,False,2
+C-CLC-C-C-C,Rain,0,0,0,False,2
+C-CLC-C-C-L,Rain,0,0,0,False,2
+C-CLC-C-C-D,Rain,0,0,0,False,2
+C-CLC-C-L-B1,Rain,0,0,0,False,2
+C-CLC-C-L-B2,Rain,0,0,0,False,2
+C-CLC-C-L-B3,Rain,0,0,0,False,2
+C-CLC-C-L-C,Rain,0,0,0,False,2
+C-CLC-C-L-L,Rain,0,0,0,False,2
+C-CLC-C-L-D,Rain,0,0,0,False,2
+C-CLC-C-X-B1,Rain,0,0,0,False,2
+C-CLC-C-X-B2,Rain,0,0,0,False,2
+C-CLC-C-X-B3,Rain,0,0,0,False,2
+C-CLC-C-X-C,Rain,0,0,0,False,2
+C-CLC-C-X-L,Rain,0,0,0,False,2
+C-CLC-C-X-D,Rain,0,0,0,False,2
+C-CLC-L-C-B1,Rain,0,0,0,False,2
+C-CLC-L-C-B2,Rain,0,0,0,False,2
+C-CLC-L-C-B3,Rain,0,0,0,False,2
+C-CLC-L-C-C,Rain,0,0,0,False,2
+C-CLC-L-C-L,Rain,0,0,0,False,2
+C-CLC-L-C-D,Rain,0,0,0,False,2
+C-CLC-L-L-B1,Rain,0,0,0,False,2
+C-CLC-L-L-B2,Rain,0,0,0,False,2
+C-CLC-L-L-B3,Rain,0,0,0,False,2
+C-CLC-L-L-C,Rain,0,0,0,False,2
+C-CLC-L-L-L,Rain,0,0,0,False,2
+C-CLC-L-L-D,Rain,0,0,0,False,2
+C-CLC-L-X-B1,Rain,0,0,0,False,2
+C-CLC-L-X-B2,Rain,0,0,0,False,2
+C-CLC-L-X-B3,Rain,0,0,0,False,2
+C-CLC-L-X-C,Rain,0,0,0,False,2
+C-CLC-L-X-L,Rain,0,0,0,False,2
+C-CLC-L-X-D,Rain,0,0,0,False,2
+C-CLC-X-C-B1,Rain,0,0,0,False,2
+C-CLC-X-C-B2,Rain,0,0,0,False,2
+C-CLC-X-C-B3,Rain,0,0,0,False,2
+C-CLC-X-C-C,Rain,0,0,0,False,2
+C-CLC-X-C-L,Rain,0,0,0,False,2
+C-CLC-X-C-D,Rain,0,0,0,False,2
+C-CLC-X-L-B1,Rain,0,0,0,False,2
+C-CLC-X-L-B2,Rain,0,0,0,False,2
+C-CLC-X-L-B3,Rain,0,0,0,False,2
+C-CLC-X-L-C,Rain,0,0,0,False,2
+C-CLC-X-L-L,Rain,0,0,0,False,2
+C-CLC-X-L-D,Rain,0,0,0,False,2
+C-CLC-X-X-B1,Rain,0,0,0,False,2
+C-CLC-X-X-B2,Rain,0,0,0,False,2
+C-CLC-X-X-B3,Rain,0,0,0,False,2
+C-CLC-X-X-C,Rain,0,0,0,False,2
+C-CLC-X-X-L,Rain,0,0,0,False,2
+C-CLC-X-X-D,Rain,0,0,0,False,2
+C-CLL-C-C-B1,Rain,0,0,0,False,2
+C-CLL-C-C-B2,Rain,0,0,0,False,2
+C-CLL-C-C-B3,Rain,0,0,0,False,2
+C-CLL-C-C-C,Rain,0,0,0,False,2
+C-CLL-C-C-L,Rain,0,0,0,False,2
+C-CLL-C-C-D,Rain,0,0,0,False,2
+C-CLL-C-L-B1,Rain,0,0,0,False,2
+C-CLL-C-L-B2,Rain,0,0,0,False,2
+C-CLL-C-L-B3,Rain,0,0,0,False,2
+C-CLL-C-L-C,Rain,0,0,0,False,2
+C-CLL-C-L-L,Rain,0,0,0,False,2
+C-CLL-C-L-D,Rain,0,0,0,False,2
+C-CLL-C-X-B1,Rain,0,0,0,False,2
+C-CLL-C-X-B2,Rain,0,0,0,False,2
+C-CLL-C-X-B3,Rain,0,0,0,False,2
+C-CLL-C-X-C,Rain,0,0,0,False,2
+C-CLL-C-X-L,Rain,0,0,0,False,2
+C-CLL-C-X-D,Rain,0,0,0,False,2
+C-CLL-L-C-B1,Rain,0,0,0,False,2
+C-CLL-L-C-B2,Rain,0,0,0,False,2
+C-CLL-L-C-B3,Rain,0,0,0,False,2
+C-CLL-L-C-C,Rain,0,0,0,False,2
+C-CLL-L-C-L,Rain,0,0,0,False,2
+C-CLL-L-C-D,Rain,0,0,0,False,2
+C-CLL-L-L-B1,Rain,0,0,0,False,2
+C-CLL-L-L-B2,Rain,0,0,0,False,2
+C-CLL-L-L-B3,Rain,0,0,0,False,2
+C-CLL-L-L-C,Rain,0,0,0,False,2
+C-CLL-L-L-L,Rain,0,0,0,False,2
+C-CLL-L-L-D,Rain,0,0,0,False,2
+C-CLL-L-X-B1,Rain,0,0,0,False,2
+C-CLL-L-X-B2,Rain,0,0,0,False,2
+C-CLL-L-X-B3,Rain,0,0,0,False,2
+C-CLL-L-X-C,Rain,0,0,0,False,2
+C-CLL-L-X-L,Rain,0,0,0,False,2
+C-CLL-L-X-D,Rain,0,0,0,False,2
+C-CLL-X-C-B1,Rain,0,0,0,False,2
+C-CLL-X-C-B2,Rain,0,0,0,False,2
+C-CLL-X-C-B3,Rain,0,0,0,False,2
+C-CLL-X-C-C,Rain,0,0,0,False,2
+C-CLL-X-C-L,Rain,0,0,0,False,2
+C-CLL-X-C-D,Rain,0,0,0,False,2
+C-CLL-X-L-B1,Rain,0,0,0,False,2
+C-CLL-X-L-B2,Rain,0,0,0,False,2
+C-CLL-X-L-B3,Rain,0,0,0,False,2
+C-CLL-X-L-C,Rain,0,0,0,False,2
+C-CLL-X-L-L,Rain,0,0,0,False,2
+C-CLL-X-L-D,Rain,0,0,0,False,2
+C-CLL-X-X-B1,Rain,0,0,0,False,2
+C-CLL-X-X-B2,Rain,0,0,0,False,2
+C-CLL-X-X-B3,Rain,0,0,0,False,2
+C-CLL-X-X-C,Rain,0,0,0,False,2
+C-CLL-X-X-L,Rain,0,0,0,False,2
+C-CLL-X-X-D,Rain,0,0,0,False,2
+C-LCC-C-C-B1,Rain,0,0,0,False,2
+C-LCC-C-C-B2,Rain,0,0,0,False,2
+C-LCC-C-C-B3,Rain,0,0,0,False,2
+C-LCC-C-C-C,Rain,0,0,0,False,2
+C-LCC-C-C-L,Rain,0,0,0,False,2
+C-LCC-C-C-D,Rain,0,0,0,False,2
+C-LCC-C-L-B1,Rain,0,0,0,False,2
+C-LCC-C-L-B2,Rain,0,0,0,False,2
+C-LCC-C-L-B3,Rain,0,0,0,False,2
+C-LCC-C-L-C,Rain,0,0,0,False,2
+C-LCC-C-L-L,Rain,0,0,0,False,2
+C-LCC-C-L-D,Rain,0,0,0,False,2
+C-LCC-C-X-B1,Rain,0,0,0,False,2
+C-LCC-C-X-B2,Rain,0,0,0,False,2
+C-LCC-C-X-B3,Rain,0,0,0,False,2
+C-LCC-C-X-C,Rain,0,0,0,False,2
+C-LCC-C-X-L,Rain,0,0,0,False,2
+C-LCC-C-X-D,Rain,0,0,0,False,2
+C-LCC-L-C-B1,Rain,0,0,0,False,2
+C-LCC-L-C-B2,Rain,0,0,0,False,2
+C-LCC-L-C-B3,Rain,0,0,0,False,2
+C-LCC-L-C-C,Rain,0,0,0,False,2
+C-LCC-L-C-L,Rain,0,0,0,False,2
+C-LCC-L-C-D,Rain,0,0,0,False,2
+C-LCC-L-L-B1,Rain,0,0,0,False,2
+C-LCC-L-L-B2,Rain,0,0,0,False,2
+C-LCC-L-L-B3,Rain,0,0,0,False,2
+C-LCC-L-L-C,Rain,0,0,0,False,2
+C-LCC-L-L-L,Rain,0,0,0,False,2
+C-LCC-L-L-D,Rain,0,0,0,False,2
+C-LCC-L-X-B1,Rain,0,0,0,False,2
+C-LCC-L-X-B2,Rain,0,0,0,False,2
+C-LCC-L-X-B3,Rain,0,0,0,False,2
+C-LCC-L-X-C,Rain,0,0,0,False,2
+C-LCC-L-X-L,Rain,0,0,0,False,2
+C-LCC-L-X-D,Rain,0,0,0,False,2
+C-LCC-X-C-B1,Rain,0,0,0,False,2
+C-LCC-X-C-B2,Rain,0,0,0,False,2
+C-LCC-X-C-B3,Rain,0,0,0,False,2
+C-LCC-X-C-C,Rain,0,0,0,False,2
+C-LCC-X-C-L,Rain,0,0,0,False,2
+C-LCC-X-C-D,Rain,0,0,0,False,2
+C-LCC-X-L-B1,Rain,0,0,0,False,2
+C-LCC-X-L-B2,Rain,0,0,0,False,2
+C-LCC-X-L-B3,Rain,0,0,0,False,2
+C-LCC-X-L-C,Rain,0,0,0,False,2
+C-LCC-X-L-L,Rain,0,0,0,False,2
+C-LCC-X-L-D,Rain,0,0,0,False,2
+C-LCC-X-X-B1,Rain,0,0,0,False,2
+C-LCC-X-X-B2,Rain,0,0,0,False,2
+C-LCC-X-X-B3,Rain,0,0,0,False,2
+C-LCC-X-X-C,Rain,0,0,0,False,2
+C-LCC-X-X-L,Rain,0,0,0,False,2
+C-LCC-X-X-D,Rain,0,0,0,False,2
+C-LCL-C-C-B1,Rain,0,0,0,False,2
+C-LCL-C-C-B2,Rain,0,0,0,False,2
+C-LCL-C-C-B3,Rain,0,0,0,False,2
+C-LCL-C-C-C,Rain,0,0,0,False,2
+C-LCL-C-C-L,Rain,0,0,0,False,2
+C-LCL-C-C-D,Rain,0,0,0,False,2
+C-LCL-C-L-B1,Rain,0,0,0,False,2
+C-LCL-C-L-B2,Rain,0,0,0,False,2
+C-LCL-C-L-B3,Rain,0,0,0,False,2
+C-LCL-C-L-C,Rain,0,0,0,False,2
+C-LCL-C-L-L,Rain,0,0,0,False,2
+C-LCL-C-L-D,Rain,0,0,0,False,2
+C-LCL-C-X-B1,Rain,0,0,0,False,2
+C-LCL-C-X-B2,Rain,0,0,0,False,2
+C-LCL-C-X-B3,Rain,0,0,0,False,2
+C-LCL-C-X-C,Rain,0,0,0,False,2
+C-LCL-C-X-L,Rain,0,0,0,False,2
+C-LCL-C-X-D,Rain,0,0,0,False,2
+C-LCL-L-C-B1,Rain,0,0,0,False,2
+C-LCL-L-C-B2,Rain,0,0,0,False,2
+C-LCL-L-C-B3,Rain,0,0,0,False,2
+C-LCL-L-C-C,Rain,0,0,0,False,2
+C-LCL-L-C-L,Rain,0,0,0,False,2
+C-LCL-L-C-D,Rain,0,0,0,False,2
+C-LCL-L-L-B1,Rain,0,0,0,False,2
+C-LCL-L-L-B2,Rain,0,0,0,False,2
+C-LCL-L-L-B3,Rain,0,0,0,False,2
+C-LCL-L-L-C,Rain,0,0,0,False,2
+C-LCL-L-L-L,Rain,0,0,0,False,2
+C-LCL-L-L-D,Rain,0,0,0,False,2
+C-LCL-L-X-B1,Rain,0,0,0,False,2
+C-LCL-L-X-B2,Rain,0,0,0,False,2
+C-LCL-L-X-B3,Rain,0,0,0,False,2
+C-LCL-L-X-C,Rain,0,0,0,False,2
+C-LCL-L-X-L,Rain,0,0,0,False,2
+C-LCL-L-X-D,Rain,0,0,0,False,2
+C-LCL-X-C-B1,Rain,0,0,0,False,2
+C-LCL-X-C-B2,Rain,0,0,0,False,2
+C-LCL-X-C-B3,Rain,0,0,0,False,2
+C-LCL-X-C-C,Rain,0,0,0,False,2
+C-LCL-X-C-L,Rain,0,0,0,False,2
+C-LCL-X-C-D,Rain,0,0,0,False,2
+C-LCL-X-L-B1,Rain,0,0,0,False,2
+C-LCL-X-L-B2,Rain,0,0,0,False,2
+C-LCL-X-L-B3,Rain,0,0,0,False,2
+C-LCL-X-L-C,Rain,0,0,0,False,2
+C-LCL-X-L-L,Rain,0,0,0,False,2
+C-LCL-X-L-D,Rain,0,0,0,False,2
+C-LCL-X-X-B1,Rain,0,0,0,False,2
+C-LCL-X-X-B2,Rain,0,0,0,False,2
+C-LCL-X-X-B3,Rain,0,0,0,False,2
+C-LCL-X-X-C,Rain,0,0,0,False,2
+C-LCL-X-X-L,Rain,0,0,0,False,2
+C-LCL-X-X-D,Rain,0,0,0,False,2
+C-LLC-C-C-B1,Rain,0,0,0,False,2
+C-LLC-C-C-B2,Rain,0,0,0,False,2
+C-LLC-C-C-B3,Rain,0,0,0,False,2
+C-LLC-C-C-C,Rain,0,0,0,False,2
+C-LLC-C-C-L,Rain,0,0,0,False,2
+C-LLC-C-C-D,Rain,0,0,0,False,2
+C-LLC-C-L-B1,Rain,0,0,0,False,2
+C-LLC-C-L-B2,Rain,0,0,0,False,2
+C-LLC-C-L-B3,Rain,0,0,0,False,2
+C-LLC-C-L-C,Rain,0,0,0,False,2
+C-LLC-C-L-L,Rain,0,0,0,False,2
+C-LLC-C-L-D,Rain,0,0,0,False,2
+C-LLC-C-X-B1,Rain,0,0,0,False,2
+C-LLC-C-X-B2,Rain,0,0,0,False,2
+C-LLC-C-X-B3,Rain,0,0,0,False,2
+C-LLC-C-X-C,Rain,0,0,0,False,2
+C-LLC-C-X-L,Rain,0,0,0,False,2
+C-LLC-C-X-D,Rain,0,0,0,False,2
+C-LLC-L-C-B1,Rain,0,0,0,False,2
+C-LLC-L-C-B2,Rain,0,0,0,False,2
+C-LLC-L-C-B3,Rain,0,0,0,False,2
+C-LLC-L-C-C,Rain,0,0,0,False,2
+C-LLC-L-C-L,Rain,0,0,0,False,2
+C-LLC-L-C-D,Rain,0,0,0,False,2
+C-LLC-L-L-B1,Rain,0,0,0,False,2
+C-LLC-L-L-B2,Rain,0,0,0,False,2
+C-LLC-L-L-B3,Rain,0,0,0,False,2
+C-LLC-L-L-C,Rain,0,0,0,False,2
+C-LLC-L-L-L,Rain,0,0,0,False,2
+C-LLC-L-L-D,Rain,0,0,0,False,2
+C-LLC-L-X-B1,Rain,0,0,0,False,2
+C-LLC-L-X-B2,Rain,0,0,0,False,2
+C-LLC-L-X-B3,Rain,0,0,0,False,2
+C-LLC-L-X-C,Rain,0,0,0,False,2
+C-LLC-L-X-L,Rain,0,0,0,False,2
+C-LLC-L-X-D,Rain,0,0,0,False,2
+C-LLC-X-C-B1,Rain,0,0,0,False,2
+C-LLC-X-C-B2,Rain,0,0,0,False,2
+C-LLC-X-C-B3,Rain,0,0,0,False,2
+C-LLC-X-C-C,Rain,0,0,0,False,2
+C-LLC-X-C-L,Rain,0,0,0,False,2
+C-LLC-X-C-D,Rain,0,0,0,False,2
+C-LLC-X-L-B1,Rain,0,0,0,False,2
+C-LLC-X-L-B2,Rain,0,0,0,False,2
+C-LLC-X-L-B3,Rain,0,0,0,False,2
+C-LLC-X-L-C,Rain,0,0,0,False,2
+C-LLC-X-L-L,Rain,0,0,0,False,2
+C-LLC-X-L-D,Rain,0,0,0,False,2
+C-LLC-X-X-B1,Rain,0,0,0,False,2
+C-LLC-X-X-B2,Rain,0,0,0,False,2
+C-LLC-X-X-B3,Rain,0,0,0,False,2
+C-LLC-X-X-C,Rain,0,0,0,False,2
+C-LLC-X-X-L,Rain,0,0,0,False,2
+C-LLC-X-X-D,Rain,0,0,0,False,2
+C-LLL-C-C-B1,Rain,0,0,0,False,2
+C-LLL-C-C-B2,Rain,0,0,0,False,2
+C-LLL-C-C-B3,Rain,0,0,0,False,2
+C-LLL-C-C-C,Rain,0,0,0,False,2
+C-LLL-C-C-L,Rain,0,0,0,False,2
+C-LLL-C-C-D,Rain,0,0,0,False,2
+C-LLL-C-L-B1,Rain,0,0,0,False,2
+C-LLL-C-L-B2,Rain,0,0,0,False,2
+C-LLL-C-L-B3,Rain,0,0,0,False,2
+C-LLL-C-L-C,Rain,0,0,0,False,2
+C-LLL-C-L-L,Rain,0,0,0,False,2
+C-LLL-C-L-D,Rain,0,0,0,False,2
+C-LLL-C-X-B1,Rain,0,0,0,False,2
+C-LLL-C-X-B2,Rain,0,0,0,False,2
+C-LLL-C-X-B3,Rain,0,0,0,False,2
+C-LLL-C-X-C,Rain,0,0,0,False,2
+C-LLL-C-X-L,Rain,0,0,0,False,2
+C-LLL-C-X-D,Rain,0,0,0,False,2
+C-LLL-L-C-B1,Rain,0,0,0,False,2
+C-LLL-L-C-B2,Rain,0,0,0,False,2
+C-LLL-L-C-B3,Rain,0,0,0,False,2
+C-LLL-L-C-C,Rain,0,0,0,False,2
+C-LLL-L-C-L,Rain,0,0,0,False,2
+C-LLL-L-C-D,Rain,0,0,0,False,2
+C-LLL-L-L-B1,Rain,0,0,0,False,2
+C-LLL-L-L-B2,Rain,0,0,0,False,2
+C-LLL-L-L-B3,Rain,0,0,0,False,2
+C-LLL-L-L-C,Rain,0,0,0,False,2
+C-LLL-L-L-L,Rain,0,0,0,False,2
+C-LLL-L-L-D,Rain,0,0,0,False,2
+C-LLL-L-X-B1,Rain,0,0,0,False,2
+C-LLL-L-X-B2,Rain,0,0,0,False,2
+C-LLL-L-X-B3,Rain,0,0,0,False,2
+C-LLL-L-X-C,Rain,0,0,0,False,2
+C-LLL-L-X-L,Rain,0,0,0,False,2
+C-LLL-L-X-D,Rain,0,0,0,False,2
+C-LLL-X-C-B1,Rain,0,0,0,False,2
+C-LLL-X-C-B2,Rain,0,0,0,False,2
+C-LLL-X-C-B3,Rain,0,0,0,False,2
+C-LLL-X-C-C,Rain,0,0,0,False,2
+C-LLL-X-C-L,Rain,0,0,0,False,2
+C-LLL-X-C-D,Rain,0,0,0,False,2
+C-LLL-X-L-B1,Rain,0,0,0,False,2
+C-LLL-X-L-B2,Rain,0,0,0,False,2
+C-LLL-X-L-B3,Rain,0,0,0,False,2
+C-LLL-X-L-C,Rain,0,0,0,False,2
+C-LLL-X-L-L,Rain,0,0,0,False,2
+C-LLL-X-L-D,Rain,0,0,0,False,2
+C-LLL-X-X-B1,Rain,0,0,0,False,2
+C-LLL-X-X-B2,Rain,0,0,0,False,2
+C-LLL-X-X-B3,Rain,0,0,0,False,2
+C-LLL-X-X-C,Rain,0,0,0,False,2
+C-LLL-X-X-L,Rain,0,0,0,False,2
+C-LLL-X-X-D,Rain,0,0,0,False,2
+L-CCC-C-C-B1,Rain,0,0,0,False,2
+L-CCC-C-C-B2,Rain,0,0,0,False,2
+L-CCC-C-C-B3,Rain,0,0,0,False,2
+L-CCC-C-C-C,Rain,0,0,0,False,2
+L-CCC-C-C-L,Rain,0,0,0,False,2
+L-CCC-C-C-D,Rain,0,0,0,False,2
+L-CCC-C-L-B1,Rain,0,0,0,False,2
+L-CCC-C-L-B2,Rain,0,0,0,False,2
+L-CCC-C-L-B3,Rain,0,0,0,False,2
+L-CCC-C-L-C,Rain,0,0,0,False,2
+L-CCC-C-L-L,Rain,0,0,0,False,2
+L-CCC-C-L-D,Rain,0,0,0,False,2
+L-CCC-C-X-B1,Rain,0,0,0,False,2
+L-CCC-C-X-B2,Rain,0,0,0,False,2
+L-CCC-C-X-B3,Rain,0,0,0,False,2
+L-CCC-C-X-C,Rain,0,0,0,False,2
+L-CCC-C-X-L,Rain,0,0,0,False,2
+L-CCC-C-X-D,Rain,0,0,0,False,2
+L-CCC-L-C-B1,Rain,0,0,0,False,2
+L-CCC-L-C-B2,Rain,0,0,0,False,2
+L-CCC-L-C-B3,Rain,0,0,0,False,2
+L-CCC-L-C-C,Rain,0,0,0,False,2
+L-CCC-L-C-L,Rain,0,0,0,False,2
+L-CCC-L-C-D,Rain,0,0,0,False,2
+L-CCC-L-L-B1,Rain,0,0,0,False,2
+L-CCC-L-L-B2,Rain,0,0,0,False,2
+L-CCC-L-L-B3,Rain,0,0,0,False,2
+L-CCC-L-L-C,Rain,0,0,0,False,2
+L-CCC-L-L-L,Rain,0,0,0,False,2
+L-CCC-L-L-D,Rain,0,0,0,False,2
+L-CCC-L-X-B1,Rain,0,0,0,False,2
+L-CCC-L-X-B2,Rain,0,0,0,False,2
+L-CCC-L-X-B3,Rain,0,0,0,False,2
+L-CCC-L-X-C,Rain,0,0,0,False,2
+L-CCC-L-X-L,Rain,0,0,0,False,2
+L-CCC-L-X-D,Rain,0,0,0,False,2
+L-CCC-X-C-B1,Rain,0,0,0,False,2
+L-CCC-X-C-B2,Rain,0,0,0,False,2
+L-CCC-X-C-B3,Rain,0,0,0,False,2
+L-CCC-X-C-C,Rain,0,0,0,False,2
+L-CCC-X-C-L,Rain,0,0,0,False,2
+L-CCC-X-C-D,Rain,0,0,0,False,2
+L-CCC-X-L-B1,Rain,0,0,0,False,2
+L-CCC-X-L-B2,Rain,0,0,0,False,2
+L-CCC-X-L-B3,Rain,0,0,0,False,2
+L-CCC-X-L-C,Rain,0,0,0,False,2
+L-CCC-X-L-L,Rain,0,0,0,False,2
+L-CCC-X-L-D,Rain,0,0,0,False,2
+L-CCC-X-X-B1,Rain,0,0,0,False,2
+L-CCC-X-X-B2,Rain,0,0,0,False,2
+L-CCC-X-X-B3,Rain,0,0,0,False,2
+L-CCC-X-X-C,Rain,0,0,0,False,2
+L-CCC-X-X-L,Rain,0,0,0,False,2
+L-CCC-X-X-D,Rain,0,0,0,False,2
+L-CCL-C-C-B1,Rain,0,0,0,False,2
+L-CCL-C-C-B2,Rain,0,0,0,False,2
+L-CCL-C-C-B3,Rain,0,0,0,False,2
+L-CCL-C-C-C,Rain,0,0,0,False,2
+L-CCL-C-C-L,Rain,0,0,0,False,2
+L-CCL-C-C-D,Rain,0,0,0,False,2
+L-CCL-C-L-B1,Rain,0,0,0,False,2
+L-CCL-C-L-B2,Rain,0,0,0,False,2
+L-CCL-C-L-B3,Rain,0,0,0,False,2
+L-CCL-C-L-C,Rain,0,0,0,False,2
+L-CCL-C-L-L,Rain,0,0,0,False,2
+L-CCL-C-L-D,Rain,0,0,0,False,2
+L-CCL-C-X-B1,Rain,0,0,0,False,2
+L-CCL-C-X-B2,Rain,0,0,0,False,2
+L-CCL-C-X-B3,Rain,0,0,0,False,2
+L-CCL-C-X-C,Rain,0,0,0,False,2
+L-CCL-C-X-L,Rain,0,0,0,False,2
+L-CCL-C-X-D,Rain,0,0,0,False,2
+L-CCL-L-C-B1,Rain,0,0,0,False,2
+L-CCL-L-C-B2,Rain,0,0,0,False,2
+L-CCL-L-C-B3,Rain,0,0,0,False,2
+L-CCL-L-C-C,Rain,0,0,0,False,2
+L-CCL-L-C-L,Rain,0,0,0,False,2
+L-CCL-L-C-D,Rain,0,0,0,False,2
+L-CCL-L-L-B1,Rain,0,0,0,False,2
+L-CCL-L-L-B2,Rain,0,0,0,False,2
+L-CCL-L-L-B3,Rain,0,0,0,False,2
+L-CCL-L-L-C,Rain,0,0,0,False,2
+L-CCL-L-L-L,Rain,0,0,0,False,2
+L-CCL-L-L-D,Rain,0,0,0,False,2
+L-CCL-L-X-B1,Rain,0,0,0,False,2
+L-CCL-L-X-B2,Rain,0,0,0,False,2
+L-CCL-L-X-B3,Rain,0,0,0,False,2
+L-CCL-L-X-C,Rain,0,0,0,False,2
+L-CCL-L-X-L,Rain,0,0,0,False,2
+L-CCL-L-X-D,Rain,0,0,0,False,2
+L-CCL-X-C-B1,Rain,0,0,0,False,2
+L-CCL-X-C-B2,Rain,0,0,0,False,2
+L-CCL-X-C-B3,Rain,0,0,0,False,2
+L-CCL-X-C-C,Rain,0,0,0,False,2
+L-CCL-X-C-L,Rain,0,0,0,False,2
+L-CCL-X-C-D,Rain,0,0,0,False,2
+L-CCL-X-L-B1,Rain,0,0,0,False,2
+L-CCL-X-L-B2,Rain,0,0,0,False,2
+L-CCL-X-L-B3,Rain,0,0,0,False,2
+L-CCL-X-L-C,Rain,0,0,0,False,2
+L-CCL-X-L-L,Rain,0,0,0,False,2
+L-CCL-X-L-D,Rain,0,0,0,False,2
+L-CCL-X-X-B1,Rain,0,0,0,False,2
+L-CCL-X-X-B2,Rain,0,0,0,False,2
+L-CCL-X-X-B3,Rain,0,0,0,False,2
+L-CCL-X-X-C,Rain,0,0,0,False,2
+L-CCL-X-X-L,Rain,0,0,0,False,2
+L-CCL-X-X-D,Rain,0,0,0,False,2
+L-CLC-C-C-B1,Rain,0,0,0,False,2
+L-CLC-C-C-B2,Rain,0,0,0,False,2
+L-CLC-C-C-B3,Rain,0,0,0,False,2
+L-CLC-C-C-C,Rain,0,0,0,False,2
+L-CLC-C-C-L,Rain,0,0,0,False,2
+L-CLC-C-C-D,Rain,0,0,0,False,2
+L-CLC-C-L-B1,Rain,0,0,0,False,2
+L-CLC-C-L-B2,Rain,0,0,0,False,2
+L-CLC-C-L-B3,Rain,0,0,0,False,2
+L-CLC-C-L-C,Rain,0,0,0,False,2
+L-CLC-C-L-L,Rain,0,0,0,False,2
+L-CLC-C-L-D,Rain,0,0,0,False,2
+L-CLC-C-X-B1,Rain,0,0,0,False,2
+L-CLC-C-X-B2,Rain,0,0,0,False,2
+L-CLC-C-X-B3,Rain,0,0,0,False,2
+L-CLC-C-X-C,Rain,0,0,0,False,2
+L-CLC-C-X-L,Rain,0,0,0,False,2
+L-CLC-C-X-D,Rain,0,0,0,False,2
+L-CLC-L-C-B1,Rain,0,0,0,False,2
+L-CLC-L-C-B2,Rain,0,0,0,False,2
+L-CLC-L-C-B3,Rain,0,0,0,False,2
+L-CLC-L-C-C,Rain,0,0,0,False,2
+L-CLC-L-C-L,Rain,0,0,0,False,2
+L-CLC-L-C-D,Rain,0,0,0,False,2
+L-CLC-L-L-B1,Rain,0,0,0,False,2
+L-CLC-L-L-B2,Rain,0,0,0,False,2
+L-CLC-L-L-B3,Rain,0,0,0,False,2
+L-CLC-L-L-C,Rain,0,0,0,False,2
+L-CLC-L-L-L,Rain,0,0,0,False,2
+L-CLC-L-L-D,Rain,0,0,0,False,2
+L-CLC-L-X-B1,Rain,0,0,0,False,2
+L-CLC-L-X-B2,Rain,0,0,0,False,2
+L-CLC-L-X-B3,Rain,0,0,0,False,2
+L-CLC-L-X-C,Rain,0,0,0,False,2
+L-CLC-L-X-L,Rain,0,0,0,False,2
+L-CLC-L-X-D,Rain,0,0,0,False,2
+L-CLC-X-C-B1,Rain,0,0,0,False,2
+L-CLC-X-C-B2,Rain,0,0,0,False,2
+L-CLC-X-C-B3,Rain,0,0,0,False,2
+L-CLC-X-C-C,Rain,0,0,0,False,2
+L-CLC-X-C-L,Rain,0,0,0,False,2
+L-CLC-X-C-D,Rain,0,0,0,False,2
+L-CLC-X-L-B1,Rain,0,0,0,False,2
+L-CLC-X-L-B2,Rain,0,0,0,False,2
+L-CLC-X-L-B3,Rain,0,0,0,False,2
+L-CLC-X-L-C,Rain,0,0,0,False,2
+L-CLC-X-L-L,Rain,0,0,0,False,2
+L-CLC-X-L-D,Rain,0,0,0,False,2
+L-CLC-X-X-B1,Rain,0,0,0,False,2
+L-CLC-X-X-B2,Rain,0,0,0,False,2
+L-CLC-X-X-B3,Rain,0,0,0,False,2
+L-CLC-X-X-C,Rain,0,0,0,False,2
+L-CLC-X-X-L,Rain,0,0,0,False,2
+L-CLC-X-X-D,Rain,0,0,0,False,2
+L-CLL-C-C-B1,Rain,0,0,0,False,2
+L-CLL-C-C-B2,Rain,0,0,0,False,2
+L-CLL-C-C-B3,Rain,0,0,0,False,2
+L-CLL-C-C-C,Rain,0,0,0,False,2
+L-CLL-C-C-L,Rain,0,0,0,False,2
+L-CLL-C-C-D,Rain,0,0,0,False,2
+L-CLL-C-L-B1,Rain,0,0,0,False,2
+L-CLL-C-L-B2,Rain,0,0,0,False,2
+L-CLL-C-L-B3,Rain,0,0,0,False,2
+L-CLL-C-L-C,Rain,0,0,0,False,2
+L-CLL-C-L-L,Rain,0,0,0,False,2
+L-CLL-C-L-D,Rain,0,0,0,False,2
+L-CLL-C-X-B1,Rain,0,0,0,False,2
+L-CLL-C-X-B2,Rain,0,0,0,False,2
+L-CLL-C-X-B3,Rain,0,0,0,False,2
+L-CLL-C-X-C,Rain,0,0,0,False,2
+L-CLL-C-X-L,Rain,0,0,0,False,2
+L-CLL-C-X-D,Rain,0,0,0,False,2
+L-CLL-L-C-B1,Rain,0,0,0,False,2
+L-CLL-L-C-B2,Rain,0,0,0,False,2
+L-CLL-L-C-B3,Rain,0,0,0,False,2
+L-CLL-L-C-C,Rain,0,0,0,False,2
+L-CLL-L-C-L,Rain,0,0,0,False,2
+L-CLL-L-C-D,Rain,0,0,0,False,2
+L-CLL-L-L-B1,Rain,0,0,0,False,2
+L-CLL-L-L-B2,Rain,0,0,0,False,2
+L-CLL-L-L-B3,Rain,0,0,0,False,2
+L-CLL-L-L-C,Rain,0,0,0,False,2
+L-CLL-L-L-L,Rain,0,0,0,False,2
+L-CLL-L-L-D,Rain,0,0,0,False,2
+L-CLL-L-X-B1,Rain,0,0,0,False,2
+L-CLL-L-X-B2,Rain,0,0,0,False,2
+L-CLL-L-X-B3,Rain,0,0,0,False,2
+L-CLL-L-X-C,Rain,0,0,0,False,2
+L-CLL-L-X-L,Rain,0,0,0,False,2
+L-CLL-L-X-D,Rain,0,0,0,False,2
+L-CLL-X-C-B1,Rain,0,0,0,False,2
+L-CLL-X-C-B2,Rain,0,0,0,False,2
+L-CLL-X-C-B3,Rain,0,0,0,False,2
+L-CLL-X-C-C,Rain,0,0,0,False,2
+L-CLL-X-C-L,Rain,0,0,0,False,2
+L-CLL-X-C-D,Rain,0,0,0,False,2
+L-CLL-X-L-B1,Rain,0,0,0,False,2
+L-CLL-X-L-B2,Rain,0,0,0,False,2
+L-CLL-X-L-B3,Rain,0,0,0,False,2
+L-CLL-X-L-C,Rain,0,0,0,False,2
+L-CLL-X-L-L,Rain,0,0,0,False,2
+L-CLL-X-L-D,Rain,0,0,0,False,2
+L-CLL-X-X-B1,Rain,0,0,0,False,2
+L-CLL-X-X-B2,Rain,0,0,0,False,2
+L-CLL-X-X-B3,Rain,0,0,0,False,2
+L-CLL-X-X-C,Rain,0,0,0,False,2
+L-CLL-X-X-L,Rain,0,0,0,False,2
+L-CLL-X-X-D,Rain,0,0,0,False,2
+L-LCC-C-C-B1,Rain,0,0,0,False,2
+L-LCC-C-C-B2,Rain,0,0,0,False,2
+L-LCC-C-C-B3,Rain,0,0,0,False,2
+L-LCC-C-C-C,Rain,0,0,0,False,2
+L-LCC-C-C-L,Rain,0,0,0,False,2
+L-LCC-C-C-D,Rain,0,0,0,False,2
+L-LCC-C-L-B1,Rain,0,0,0,False,2
+L-LCC-C-L-B2,Rain,0,0,0,False,2
+L-LCC-C-L-B3,Rain,0,0,0,False,2
+L-LCC-C-L-C,Rain,0,0,0,False,2
+L-LCC-C-L-L,Rain,0,0,0,False,2
+L-LCC-C-L-D,Rain,0,0,0,False,2
+L-LCC-C-X-B1,Rain,0,0,0,False,2
+L-LCC-C-X-B2,Rain,0,0,0,False,2
+L-LCC-C-X-B3,Rain,0,0,0,False,2
+L-LCC-C-X-C,Rain,0,0,0,False,2
+L-LCC-C-X-L,Rain,0,0,0,False,2
+L-LCC-C-X-D,Rain,0,0,0,False,2
+L-LCC-L-C-B1,Rain,0,0,0,False,2
+L-LCC-L-C-B2,Rain,0,0,0,False,2
+L-LCC-L-C-B3,Rain,0,0,0,False,2
+L-LCC-L-C-C,Rain,0,0,0,False,2
+L-LCC-L-C-L,Rain,0,0,0,False,2
+L-LCC-L-C-D,Rain,0,0,0,False,2
+L-LCC-L-L-B1,Rain,0,0,0,False,2
+L-LCC-L-L-B2,Rain,0,0,0,False,2
+L-LCC-L-L-B3,Rain,0,0,0,False,2
+L-LCC-L-L-C,Rain,0,0,0,False,2
+L-LCC-L-L-L,Rain,0,0,0,False,2
+L-LCC-L-L-D,Rain,0,0,0,False,2
+L-LCC-L-X-B1,Rain,0,0,0,False,2
+L-LCC-L-X-B2,Rain,0,0,0,False,2
+L-LCC-L-X-B3,Rain,0,0,0,False,2
+L-LCC-L-X-C,Rain,0,0,0,False,2
+L-LCC-L-X-L,Rain,0,0,0,False,2
+L-LCC-L-X-D,Rain,0,0,0,False,2
+L-LCC-X-C-B1,Rain,0,0,0,False,2
+L-LCC-X-C-B2,Rain,0,0,0,False,2
+L-LCC-X-C-B3,Rain,0,0,0,False,2
+L-LCC-X-C-C,Rain,0,0,0,False,2
+L-LCC-X-C-L,Rain,0,0,0,False,2
+L-LCC-X-C-D,Rain,0,0,0,False,2
+L-LCC-X-L-B1,Rain,0,0,0,False,2
+L-LCC-X-L-B2,Rain,0,0,0,False,2
+L-LCC-X-L-B3,Rain,0,0,0,False,2
+L-LCC-X-L-C,Rain,0,0,0,False,2
+L-LCC-X-L-L,Rain,0,0,0,False,2
+L-LCC-X-L-D,Rain,0,0,0,False,2
+L-LCC-X-X-B1,Rain,0,0,0,False,2
+L-LCC-X-X-B2,Rain,0,0,0,False,2
+L-LCC-X-X-B3,Rain,0,0,0,False,2
+L-LCC-X-X-C,Rain,0,0,0,False,2
+L-LCC-X-X-L,Rain,0,0,0,False,2
+L-LCC-X-X-D,Rain,0,0,0,False,2
+L-LCL-C-C-B1,Rain,0,0,0,False,2
+L-LCL-C-C-B2,Rain,0,0,0,False,2
+L-LCL-C-C-B3,Rain,0,0,0,False,2
+L-LCL-C-C-C,Rain,0,0,0,False,2
+L-LCL-C-C-L,Rain,0,0,0,False,2
+L-LCL-C-C-D,Rain,0,0,0,False,2
+L-LCL-C-L-B1,Rain,0,0,0,False,2
+L-LCL-C-L-B2,Rain,0,0,0,False,2
+L-LCL-C-L-B3,Rain,0,0,0,False,2
+L-LCL-C-L-C,Rain,0,0,0,False,2
+L-LCL-C-L-L,Rain,0,0,0,False,2
+L-LCL-C-L-D,Rain,0,0,0,False,2
+L-LCL-C-X-B1,Rain,0,0,0,False,2
+L-LCL-C-X-B2,Rain,0,0,0,False,2
+L-LCL-C-X-B3,Rain,0,0,0,False,2
+L-LCL-C-X-C,Rain,0,0,0,False,2
+L-LCL-C-X-L,Rain,0,0,0,False,2
+L-LCL-C-X-D,Rain,0,0,0,False,2
+L-LCL-L-C-B1,Rain,0,0,0,False,2
+L-LCL-L-C-B2,Rain,0,0,0,False,2
+L-LCL-L-C-B3,Rain,0,0,0,False,2
+L-LCL-L-C-C,Rain,0,0,0,False,2
+L-LCL-L-C-L,Rain,0,0,0,False,2
+L-LCL-L-C-D,Rain,0,0,0,False,2
+L-LCL-L-L-B1,Rain,0,0,0,False,2
+L-LCL-L-L-B2,Rain,0,0,0,False,2
+L-LCL-L-L-B3,Rain,0,0,0,False,2
+L-LCL-L-L-C,Rain,0,0,0,False,2
+L-LCL-L-L-L,Rain,0,0,0,False,2
+L-LCL-L-L-D,Rain,0,0,0,False,2
+L-LCL-L-X-B1,Rain,0,0,0,False,2
+L-LCL-L-X-B2,Rain,0,0,0,False,2
+L-LCL-L-X-B3,Rain,0,0,0,False,2
+L-LCL-L-X-C,Rain,0,0,0,False,2
+L-LCL-L-X-L,Rain,0,0,0,False,2
+L-LCL-L-X-D,Rain,0,0,0,False,2
+L-LCL-X-C-B1,Rain,0,0,0,False,2
+L-LCL-X-C-B2,Rain,0,0,0,False,2
+L-LCL-X-C-B3,Rain,0,0,0,False,2
+L-LCL-X-C-C,Rain,0,0,0,False,2
+L-LCL-X-C-L,Rain,0,0,0,False,2
+L-LCL-X-C-D,Rain,0,0,0,False,2
+L-LCL-X-L-B1,Rain,0,0,0,False,2
+L-LCL-X-L-B2,Rain,0,0,0,False,2
+L-LCL-X-L-B3,Rain,0,0,0,False,2
+L-LCL-X-L-C,Rain,0,0,0,False,2
+L-LCL-X-L-L,Rain,0,0,0,False,2
+L-LCL-X-L-D,Rain,0,0,0,False,2
+L-LCL-X-X-B1,Rain,0,0,0,False,2
+L-LCL-X-X-B2,Rain,0,0,0,False,2
+L-LCL-X-X-B3,Rain,0,0,0,False,2
+L-LCL-X-X-C,Rain,0,0,0,False,2
+L-LCL-X-X-L,Rain,0,0,0,False,2
+L-LCL-X-X-D,Rain,0,0,0,False,2
+L-LLC-C-C-B1,Rain,0,0,0,False,2
+L-LLC-C-C-B2,Rain,0,0,0,False,2
+L-LLC-C-C-B3,Rain,0,0,0,False,2
+L-LLC-C-C-C,Rain,0,0,0,False,2
+L-LLC-C-C-L,Rain,0,0,0,False,2
+L-LLC-C-C-D,Rain,0,0,0,False,2
+L-LLC-C-L-B1,Rain,0,0,0,False,2
+L-LLC-C-L-B2,Rain,0,0,0,False,2
+L-LLC-C-L-B3,Rain,0,0,0,False,2
+L-LLC-C-L-C,Rain,0,0,0,False,2
+L-LLC-C-L-L,Rain,0,0,0,False,2
+L-LLC-C-L-D,Rain,0,0,0,False,2
+L-LLC-C-X-B1,Rain,0,0,0,False,2
+L-LLC-C-X-B2,Rain,0,0,0,False,2
+L-LLC-C-X-B3,Rain,0,0,0,False,2
+L-LLC-C-X-C,Rain,0,0,0,False,2
+L-LLC-C-X-L,Rain,0,0,0,False,2
+L-LLC-C-X-D,Rain,0,0,0,False,2
+L-LLC-L-C-B1,Rain,0,0,0,False,2
+L-LLC-L-C-B2,Rain,0,0,0,False,2
+L-LLC-L-C-B3,Rain,0,0,0,False,2
+L-LLC-L-C-C,Rain,0,0,0,False,2
+L-LLC-L-C-L,Rain,0,0,0,False,2
+L-LLC-L-C-D,Rain,0,0,0,False,2
+L-LLC-L-L-B1,Rain,0,0,0,False,2
+L-LLC-L-L-B2,Rain,0,0,0,False,2
+L-LLC-L-L-B3,Rain,0,0,0,False,2
+L-LLC-L-L-C,Rain,0,0,0,False,2
+L-LLC-L-L-L,Rain,0,0,0,False,2
+L-LLC-L-L-D,Rain,0,0,0,False,2
+L-LLC-L-X-B1,Rain,0,0,0,False,2
+L-LLC-L-X-B2,Rain,0,0,0,False,2
+L-LLC-L-X-B3,Rain,0,0,0,False,2
+L-LLC-L-X-C,Rain,0,0,0,False,2
+L-LLC-L-X-L,Rain,0,0,0,False,2
+L-LLC-L-X-D,Rain,0,0,0,False,2
+L-LLC-X-C-B1,Rain,0,0,0,False,2
+L-LLC-X-C-B2,Rain,0,0,0,False,2
+L-LLC-X-C-B3,Rain,0,0,0,False,2
+L-LLC-X-C-C,Rain,0,0,0,False,2
+L-LLC-X-C-L,Rain,0,0,0,False,2
+L-LLC-X-C-D,Rain,0,0,0,False,2
+L-LLC-X-L-B1,Rain,0,0,0,False,2
+L-LLC-X-L-B2,Rain,0,0,0,False,2
+L-LLC-X-L-B3,Rain,0,0,0,False,2
+L-LLC-X-L-C,Rain,0,0,0,False,2
+L-LLC-X-L-L,Rain,0,0,0,False,2
+L-LLC-X-L-D,Rain,0,0,0,False,2
+L-LLC-X-X-B1,Rain,0,0,0,False,2
+L-LLC-X-X-B2,Rain,0,0,0,False,2
+L-LLC-X-X-B3,Rain,0,0,0,False,2
+L-LLC-X-X-C,Rain,0,0,0,False,2
+L-LLC-X-X-L,Rain,0,0,0,False,2
+L-LLC-X-X-D,Rain,0,0,0,False,2
+L-LLL-C-C-B1,Rain,0,0,0,False,2
+L-LLL-C-C-B2,Rain,0,0,0,False,2
+L-LLL-C-C-B3,Rain,0,0,0,False,2
+L-LLL-C-C-C,Rain,0,0,0,False,2
+L-LLL-C-C-L,Rain,0,0,0,False,2
+L-LLL-C-C-D,Rain,0,0,0,False,2
+L-LLL-C-L-B1,Rain,0,0,0,False,2
+L-LLL-C-L-B2,Rain,0,0,0,False,2
+L-LLL-C-L-B3,Rain,0,0,0,False,2
+L-LLL-C-L-C,Rain,0,0,0,False,2
+L-LLL-C-L-L,Rain,0,0,0,False,2
+L-LLL-C-L-D,Rain,0,0,0,False,2
+L-LLL-C-X-B1,Rain,0,0,0,False,2
+L-LLL-C-X-B2,Rain,0,0,0,False,2
+L-LLL-C-X-B3,Rain,0,0,0,False,2
+L-LLL-C-X-C,Rain,0,0,0,False,2
+L-LLL-C-X-L,Rain,0,0,0,False,2
+L-LLL-C-X-D,Rain,0,0,0,False,2
+L-LLL-L-C-B1,Rain,0,0,0,False,2
+L-LLL-L-C-B2,Rain,0,0,0,False,2
+L-LLL-L-C-B3,Rain,0,0,0,False,2
+L-LLL-L-C-C,Rain,0,0,0,False,2
+L-LLL-L-C-L,Rain,0,0,0,False,2
+L-LLL-L-C-D,Rain,0,0,0,False,2
+L-LLL-L-L-B1,Rain,0,0,0,False,2
+L-LLL-L-L-B2,Rain,0,0,0,False,2
+L-LLL-L-L-B3,Rain,0,0,0,False,2
+L-LLL-L-L-C,Rain,0,0,0,False,2
+L-LLL-L-L-L,Rain,0,0,0,False,2
+L-LLL-L-L-D,Rain,0,0,0,False,2
+L-LLL-L-X-B1,Rain,0,0,0,False,2
+L-LLL-L-X-B2,Rain,0,0,0,False,2
+L-LLL-L-X-B3,Rain,0,0,0,False,2
+L-LLL-L-X-C,Rain,0,0,0,False,2
+L-LLL-L-X-L,Rain,0,0,0,False,2
+L-LLL-L-X-D,Rain,0,0,0,False,2
+L-LLL-X-C-B1,Rain,0,0,0,False,2
+L-LLL-X-C-B2,Rain,0,0,0,False,2
+L-LLL-X-C-B3,Rain,0,0,0,False,2
+L-LLL-X-C-C,Rain,0,0,0,False,2
+L-LLL-X-C-L,Rain,0,0,0,False,2
+L-LLL-X-C-D,Rain,0,0,0,False,2
+L-LLL-X-L-B1,Rain,0,0,0,False,2
+L-LLL-X-L-B2,Rain,0,0,0,False,2
+L-LLL-X-L-B3,Rain,0,0,0,False,2
+L-LLL-X-L-C,Rain,0,0,0,False,2
+L-LLL-X-L-L,Rain,0,0,0,False,2
+L-LLL-X-L-D,Rain,0,0,0,False,2
+L-LLL-X-X-B1,Rain,0,0,0,False,2
+L-LLL-X-X-B2,Rain,0,0,0,False,2
+L-LLL-X-X-B3,Rain,0,0,0,False,2
+L-LLL-X-X-C,Rain,0,0,0,False,2
+L-LLL-X-X-L,Rain,0,0,0,False,2
+L-LLL-X-X-D,Rain,0,0,0,False,2
